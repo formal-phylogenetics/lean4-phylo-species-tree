@@ -4,9 +4,10 @@
 #
 # Started on 2026-11-25 from the maintainer's checklist. The families, their papers and the order of
 # the papers in each, by year, are those of the maintainer's catalogue of the field (2026-11-28),
-# but for its drafts, which are not published. The citations of the entries made before it were
-# checked against Crossref; the others are the catalogue's. Each formalization records the exact
-# citation in its Phase 0, and corrects the entry here.
+# but for its drafts, which are not published, and the works whose paper could not be had. The
+# citations of the entries made before it were checked against Crossref; the others are the
+# catalogue's. Each formalization records the exact citation in its Phase 0, and corrects the entry
+# here.
 #
 # Fields of a paper:
 #   id          the repository is lean4-<id>: the method's name in lower case when the paper names
@@ -815,22 +816,9 @@ root = "Stelar"
 status = "todo"
 
 [[paper]]
-id = "reconcils"
-family = 2
-order = 30
-short = "reconcILS"
-authors = "Mishra, Smith, Hahn"
-year = "2023"
-title = "reconcILS: A gene tree-species tree reconciliation algorithm that allows for incomplete lineage sorting"
-url = "https://doi.org/10.1101/2023.11.03.565544"
-kind = "method"
-root = "Reconcils"
-status = "todo"
-
-[[paper]]
 id = "liu2023-weighted"
 family = 2
-order = 31
+order = 30
 authors = "Liu, Warnow"
 year = "2023"
 title = "Weighted ASTRID: fast and accurate species trees from weighted internode distances"
@@ -842,7 +830,7 @@ status = "todo"
 [[paper]]
 id = "dist"
 family = 2
-order = 32
+order = 31
 short = "DIST"
 authors = "de Jong, Janke"
 year = "2025"
@@ -855,7 +843,7 @@ status = "todo"
 [[paper]]
 id = "alver2025"
 family = 2
-order = 33
+order = 32
 authors = "Alver, Christensen, Degnan"
 year = "2025"
 title = "Improvement to GLASS/Maximum Tree Method of Species Tree Inference Using Measurement Error Modified Single Linkage Clustering."
@@ -867,7 +855,7 @@ status = "todo"
 [[paper]]
 id = "stelar-x"
 family = 2
-order = 34
+order = 33
 short = "STELAR-X"
 authors = "Saha, Bayzid"
 year = "2026"
@@ -881,7 +869,7 @@ builds_on = ["stelar"]
 [[paper]]
 id = "zaman2026"
 family = 2
-order = 35
+order = 34
 authors = "Zaman et al."
 year = "2026"
 title = "Triplet-Based Species Tree Estimation: Sensitivity to Gene Tree Rooting (or Lack Thereof)"
@@ -2394,22 +2382,9 @@ root = "Ciach2018"
 status = "todo"
 
 [[paper]]
-id = "phylopypruner"
-family = 5
-order = 63
-short = "PhyloPyPruner"
-authors = "Thalen"
-year = "2018"
-title = "PhyloPyPruner: Tree-based Orthology Inference for Phylogenomics with New Methods for Identifying and Excluding Contamination"
-url = "https://www.semanticscholar.org/paper/d0a6df9f05e1a8fbf5ebe22e9667524b3bbaaba9"
-kind = "method"
-root = "Phylopypruner"
-status = "todo"
-
-[[paper]]
 id = "du2018"
 family = 5
-order = 64
+order = 63
 authors = "Du, Nakhleh"
 year = "2018"
 title = "Species Tree and Reconciliation Estimation under a Duplication-Loss-Coalescence Model"
@@ -2421,7 +2396,7 @@ status = "todo"
 [[paper]]
 id = "stag"
 family = 5
-order = 65
+order = 64
 short = "STAG"
 authors = "Emms, Kelly"
 year = "2018"
@@ -2434,7 +2409,7 @@ status = "todo"
 [[paper]]
 id = "gei2019"
 family = 5
-order = 66
+order = 65
 authors = "Geiß et al."
 year = "2019"
 title = "Best Match Graphs and Reconciliation of Gene Trees with Species Trees"
@@ -2446,7 +2421,7 @@ status = "todo"
 [[paper]]
 id = "kordi2019"
 family = 5
-order = 67
+order = 66
 authors = "Kordi, Bansal"
 year = "2019"
 title = "Exact Algorithms for Duplication-Transfer-Loss Reconciliation with Non-Binary Gene Trees"
@@ -2458,7 +2433,7 @@ status = "todo"
 [[paper]]
 id = "hasic2019-gene"
 family = 5
-order = 68
+order = 67
 authors = "Hasić, Tannier"
 year = "2019"
 title = "Gene tree reconciliation including transfers with replacement is NP-hard and FPT"
@@ -2470,7 +2445,7 @@ status = "todo"
 [[paper]]
 id = "hasic2019-species"
 family = 5
-order = 69
+order = 68
 authors = "Hasić, Tannier"
 year = "2019"
 title = "Gene tree species tree reconciliation with gene conversion"
@@ -2482,7 +2457,7 @@ status = "todo"
 [[paper]]
 id = "orthofinder"
 family = 5
-order = 70
+order = 69
 short = "OrthoFinder"
 authors = "Emms, Kelly"
 year = "2019"
@@ -2496,7 +2471,7 @@ starred = true
 [[paper]]
 id = "astral-pro"
 family = 5
-order = 71
+order = 70
 short = "ASTRAL-Pro"
 authors = "Zhang et al."
 year = "2020"
@@ -2511,7 +2486,7 @@ builds_on = ["astral"]
 [[paper]]
 id = "kamela2020"
 family = 5
-order = 72
+order = 71
 authors = "Kamela et al."
 year = "2020"
 title = "Choosing representative proteins based on splicing structure similarity improves the accuracy of gene tree reconstruction"
@@ -2523,7 +2498,7 @@ status = "todo"
 [[paper]]
 id = "fastmulrfs"
 family = 5
-order = 73
+order = 72
 short = "FastMulRFS"
 authors = "Molloy, Warnow"
 year = "2020"
@@ -2536,7 +2511,7 @@ status = "todo"
 [[paper]]
 id = "kordi2020"
 family = 5
-order = 74
+order = 73
 authors = "Kordi, Kundu, Bansal"
 year = "2020"
 title = "On Inferring Additive and Replacing Horizontal Gene Transfers Through Phylogenetic Reconciliation"
@@ -2548,7 +2523,7 @@ status = "todo"
 [[paper]]
 id = "lafond2020"
 family = 5
-order = 75
+order = 74
 authors = "Lafond, Hellmuth"
 year = "2020"
 title = "Reconstruction of time-consistent species trees."
@@ -2560,7 +2535,7 @@ status = "todo"
 [[paper]]
 id = "anselmetti2021"
 family = 5
-order = 76
+order = 75
 authors = "Anselmetti et al."
 year = "2021"
 title = "Gene tree and species tree reconciliation with endosymbiotic gene transfer"
@@ -2572,7 +2547,7 @@ status = "todo"
 [[paper]]
 id = "schaller2021"
 family = 5
-order = 77
+order = 76
 authors = "Schaller, Hellmuth, Stadler"
 year = "2021"
 title = "Orientation of Fitch Graphs and Detection of Horizontal Gene Transfer in Gene Trees"
@@ -2584,7 +2559,7 @@ status = "todo"
 [[paper]]
 id = "legried2021"
 family = 5
-order = 78
+order = 77
 authors = "Legried et al."
 year = "2021"
 title = "Polynomial-Time Statistical Estimation of Species Trees Under Gene Duplication and Loss"
@@ -2599,7 +2574,7 @@ covered_by = [
 [[paper]]
 id = "markin2021"
 family = 5
-order = 79
+order = 78
 authors = "Markin, Eulenstein"
 year = "2021"
 title = "Quartet-Based Inference Is Statistically Consistent Under the Unified Duplication-Loss-Coalescence Model"
@@ -2611,7 +2586,7 @@ status = "todo"
 [[paper]]
 id = "li2021"
 family = 5
-order = 80
+order = 79
 authors = "Li et al."
 year = "2021"
 title = "The Multilocus Multispecies Coalescent: A Flexible New Model of Gene Family Evolution."
@@ -2623,7 +2598,7 @@ status = "todo"
 [[paper]]
 id = "astral-pro2"
 family = 5
-order = 81
+order = 80
 short = "ASTRAL-Pro 2"
 authors = "Zhang, Mirarab"
 year = "2022"
@@ -2637,7 +2612,7 @@ builds_on = ["astral-pro"]
 [[paper]]
 id = "mai2022"
 family = 5
-order = 82
+order = 81
 authors = "Mai, Mirarab"
 year = "2022"
 title = "Completing gene trees without species trees in sub-quadratic time."
@@ -2649,7 +2624,7 @@ status = "todo"
 [[paper]]
 id = "disco"
 family = 5
-order = 83
+order = 82
 short = "DISCO"
 authors = "Willson et al."
 year = "2022"
@@ -2662,7 +2637,7 @@ status = "todo"
 [[paper]]
 id = "xiong2022"
 family = 5
-order = 84
+order = 83
 authors = "Xiong et al."
 year = "2022"
 title = "Species Tree Estimation and the Impact of Gene Loss Following Whole-Genome Duplication"
@@ -2674,7 +2649,7 @@ status = "todo"
 [[paper]]
 id = "hill2022"
 family = 5
-order = 85
+order = 84
 authors = "Hill, Legried, Roch"
 year = "2022"
 title = "Species Tree Estimation Under Joint Modeling of Coalescence and Duplication: Sample Complexity of Quartet Methods"
@@ -2686,7 +2661,7 @@ status = "todo"
 [[paper]]
 id = "speciesrax"
 family = 5
-order = 86
+order = 85
 short = "SpeciesRax"
 authors = "Morel et al."
 year = "2022"
@@ -2699,7 +2674,7 @@ status = "todo"
 [[paper]]
 id = "bayzid2023"
 family = 5
-order = 87
+order = 86
 authors = "Bayzid"
 year = "2023"
 title = "Inferring Optimal Species Trees in the Presence of Gene Duplication and Loss: Beyond Rooted Gene Trees"
@@ -2711,7 +2686,7 @@ status = "todo"
 [[paper]]
 id = "soewongsono2023"
 family = 5
-order = 88
+order = 87
 authors = "Soewongsono et al."
 year = "2023"
 title = "Matrix-analytic methods for the evolution of species trees, gene trees, and their reconciliation"
@@ -2723,7 +2698,7 @@ status = "todo"
 [[paper]]
 id = "alerax"
 family = 5
-order = 89
+order = 88
 short = "AleRax"
 authors = "Morel et al."
 year = "2024"
@@ -2736,7 +2711,7 @@ status = "todo"
 [[paper]]
 id = "sanchez2024"
 family = 5
-order = 90
+order = 89
 authors = "Sánchez et al."
 year = "2024"
 title = "The Path-Label Reconciliation (PLR) Dissimilarity Measure for Gene Trees"
@@ -2748,7 +2723,7 @@ status = "todo"
 [[paper]]
 id = "rafi2025"
 family = 5
-order = 91
+order = 90
 authors = "Rafi et al."
 year = "2025"
 title = "Highly Accurate Species Tree Inference from Orthologs and Paralogs through Scalable Quartet Amalgamation"
@@ -2760,7 +2735,7 @@ status = "todo"
 [[paper]]
 id = "duploss2"
 family = 5
-order = 92
+order = 91
 short = "DupLoss-2"
 authors = "Parsons, Bansal"
 year = "2026"
@@ -2773,7 +2748,7 @@ status = "todo"
 [[paper]]
 id = "parsons2026"
 family = 5
-order = 93
+order = 92
 authors = "Parsons et al."
 year = "2026"
 title = "On correctness of gene tree tagging under a unified model of gene duplication, loss, and coalescence"
@@ -2785,7 +2760,7 @@ status = "todo"
 [[paper]]
 id = "orthogarden"
 family = 5
-order = 94
+order = 93
 short = "OrthoGarden"
 authors = "Turner et al."
 year = "2026"
@@ -2798,7 +2773,7 @@ status = "todo"
 [[paper]]
 id = "splitaligner"
 family = 5
-order = 95
+order = 94
 short = "SplitAligner"
 authors = "Wu"
 year = "2026"

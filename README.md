@@ -28,13 +28,13 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Quartet inference](#1-quartet-inference) | 29 | 0 | 0 | 2 | 27 |
-| [2. Other summary methods](#2-other-summary-methods) | 35 | 0 | 0 | 0 | 35 |
+| [2. Other summary methods](#2-other-summary-methods) | 34 | 0 | 0 | 0 | 34 |
 | [3. Direct sequence-based inference](#3-direct-sequence-based-inference) | 17 | 0 | 0 | 0 | 17 |
 | [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 42 | 0 | 0 | 0 | 42 |
-| [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 95 | 0 | 0 | 1 | 94 |
+| [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 94 | 0 | 0 | 1 | 93 |
 | [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 23 | 0 | 0 | 0 | 23 |
 | [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 38 | 0 | 0 | 0 | 38 |
-| **All** | **279** | **0** | **0** | **3** | **276** |
+| **All** | **277** | **0** | **0** | **3** | **274** |
 
 <!-- END catalog:summary -->
 
@@ -117,7 +117,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Allman, Degnan, Rhodes (2018), [Species Tree Inference from Gene Splits by Unrooted STAR Methods](https://doi.org/10.1109/TCBB.2016.2604812)
 - [ ] Allman, Degnan, Rhodes (2018), [Split Probabilities and Species Tree Inference Under the Multispecies Coalescent Model](https://doi.org/10.1007/s11538-017-0363-5)
 - [ ] Islam et al. (2020), [STELAR: A Statistically Consistent Coalescent-Based Species Tree Estimation Method by Maximizing Triplet Consistency](https://doi.org/10.1186/s12864-020-6519-y)
-- [ ] Mishra, Smith, Hahn (2023), [reconcILS: A gene tree-species tree reconciliation algorithm that allows for incomplete lineage sorting](https://doi.org/10.1101/2023.11.03.565544)
 - [ ] Liu, Warnow (2023), [Weighted ASTRID: fast and accurate species trees from weighted internode distances](https://doi.org/10.1186/s13015-023-00230-6)
 - [ ] de Jong, Janke (2025), [DIST: Distance-based Inference of Species Trees](https://doi.org/10.1101/2025.05.02.651899)
 - [ ] Alver, Christensen, Degnan (2025), [Improvement to GLASS/Maximum Tree Method of Species Tree Inference Using Measurement Error Modified Single Linkage Clustering.](https://doi.org/10.1109/tcbbio.2025.3531790)
@@ -253,7 +252,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Geiß et al. (2017), [Reconstructing Gene Trees From Fitch's Xenology Relation](https://arxiv.org/abs/1711.02152)
 - [ ] Gorecki, Paszek, Eulenstein (2017), [Unconstrained Diameters for Deep Coalescence](https://doi.org/10.1109/tcbb.2016.2520937)
 - [ ] Ciach, Muszewska, Górecki (2018), [Locus-aware decomposition of gene trees with respect to polytomous species trees](https://doi.org/10.1186/s13015-018-0128-1)
-- [ ] Thalen (2018), [PhyloPyPruner: Tree-based Orthology Inference for Phylogenomics with New Methods for Identifying and Excluding Contamination](https://www.semanticscholar.org/paper/d0a6df9f05e1a8fbf5ebe22e9667524b3bbaaba9)
 - [ ] Du, Nakhleh (2018), [Species Tree and Reconciliation Estimation under a Duplication-Loss-Coalescence Model](https://doi.org/10.1145/3233547.3233600)
 - [ ] Emms, Kelly (2018), [STAG: Species Tree Inference from All Genes](https://doi.org/10.1101/267914)
 - [ ] Geiß et al. (2019), [Best Match Graphs and Reconciliation of Gene Trees with Species Trees](https://arxiv.org/abs/1904.12021)
