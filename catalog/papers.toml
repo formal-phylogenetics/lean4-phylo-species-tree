@@ -1665,15 +1665,15 @@ root = "Eulenstein1998"
 status = "todo"
 
 [[paper]]
-id = "junhyong2000"
+id = "kim2000-obscured"
 family = 5
 order = 3
-authors = "Junhyong, Benjamin"
+authors = "Kim, Salisbury"
 year = "2000"
 title = "A TREE OBSCURED BY VINES: HORIZONTAL GENE TRANSFER AND THE MEDIAN TREE METHOD OF ESTIMATING SPECIES PHYLOGENY"
 url = "https://doi.org/10.1142/9789814447362_0055"
 kind = "theory+algorithm"
-root = "Junhyong2000"
+root = "Kim2000Obscured"
 status = "todo"
 
 [[paper]]
@@ -2004,15 +2004,15 @@ root = "Stolzer2012"
 status = "todo"
 
 [[paper]]
-id = "m2012"
+id = "bayzid2012-optimal"
 family = 5
 order = 31
-authors = "M., S., T."
+authors = "Bayzid, Mirarab, Warnow"
 year = "2012"
 title = "Inferring optimal species trees under gene duplication and loss."
 url = "https://doi.org/10.1142/9789814447973_0025"
 kind = "theory+algorithm"
-root = "M2012"
+root = "Bayzid2012Optimal"
 status = "todo"
 
 [[paper]]
@@ -2078,15 +2078,15 @@ root = "Szollosi2013"
 status = "todo"
 
 [[paper]]
-id = "wenchieh2013"
+id = "chang2013"
 family = 5
 order = 37
-authors = "Wen-Chieh, Górecki, Oliver"
+authors = "Chang, Górecki, Eulenstein"
 year = "2013"
 title = "EXACT SOLUTIONS FOR SPECIES TREE INFERENCE FROM DISCORDANT GENE TREES"
 url = "https://doi.org/10.1142/s0219720013420055"
 kind = "method"
-root = "Wenchieh2013"
+root = "Chang2013"
 status = "todo"
 
 [[paper]]
@@ -2840,7 +2840,7 @@ status = "todo"
 id = "omeara2010"
 family = 6
 order = 3
-authors = "O'Meara"
+authors = "O'meara"
 year = "2010"
 title = "New Heuristic Methods for Joint Species Delimitation and Species Tree Inference"
 url = "https://doi.org/10.1093/sysbio/syp077"
