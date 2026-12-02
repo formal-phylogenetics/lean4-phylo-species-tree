@@ -28,13 +28,13 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Quartet inference](#1-quartet-inference) | 30 | 0 | 0 | 2 | 28 |
-| [2. Other summary methods](#2-other-summary-methods) | 35 | 0 | 0 | 0 | 35 |
+| [2. Other summary methods](#2-other-summary-methods) | 38 | 0 | 0 | 0 | 38 |
 | [3. Direct sequence-based inference](#3-direct-sequence-based-inference) | 17 | 0 | 0 | 0 | 17 |
 | [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 43 | 0 | 0 | 0 | 43 |
-| [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 95 | 0 | 0 | 1 | 94 |
+| [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 96 | 0 | 0 | 1 | 95 |
 | [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 27 | 0 | 0 | 0 | 27 |
 | [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 46 | 0 | 0 | 0 | 46 |
-| **All** | **293** | **0** | **0** | **3** | **290** |
+| **All** | **297** | **0** | **0** | **3** | **294** |
 
 <!-- END catalog:summary -->
 
@@ -109,11 +109,14 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Helmkamp, Jewett, Rosenberg (2012), [Improvements to a Class of Distance Matrix Methods for Inferring Species Trees from Gene Trees](https://doi.org/10.1089/cmb.2012.0042)
 - [ ] Than, Rosenberg (2013), [Mathematical properties of the deep coalescence cost](https://doi.org/10.1109/tcbb.2012.133)
 - [ ] Allman, Degnan, Rhodes (2013), [Species Tree Inference by the STAR Method and Its Generalizations](https://doi.org/10.1089/cmb.2012.0101)
+- [ ] Bayzid, Warnow (2013), [Naive binning improves phylogenomic analyses](https://doi.org/10.1093/bioinformatics/btt394)
 - [ ] DeGiorgio, Degnan (2014), [Robustness to Divergence Time Underestimation When Inferring Species Trees from Estimated Gene Trees](https://doi.org/10.1093/sysbio/syt059)
+- [ ] Mirarab et al. (2014), [Statistical binning enables an accurate coalescent-based estimation of the avian tree](https://doi.org/10.1126/science.1250463)
 - [ ] ★ Vachaspati, Warnow (2015), [ASTRID: Accurate Species Trees from Internode Distances](https://doi.org/10.1186/1471-2164-16-S10-S3)
 - [ ] Ullah, Parviainen, Lagergren (2015), [Species Tree Inference Using a Mixture Model](https://doi.org/10.1093/molbev/msv115)
 - [ ] Bayzid et al. (2015), [Weighted Statistical Binning: Enabling Statistically Consistent Genome-Scale Phylogenetic Analyses](https://doi.org/10.1371/journal.pone.0129183)
 - [ ] Bhattacharyya, Mukhopadhyay (2016), [Accumulated Coalescence Rank and Excess Gene Count for Species Tree Inference](https://doi.org/10.1007/978-3-319-38827-4_8)
+- [ ] Mirarab, Bayzid, Warnow (2016), [Evaluating Summary Methods for Multilocus Species Tree Estimation in the Presence of Incomplete Lineage Sorting](https://doi.org/10.1093/sysbio/syu063)
 - [ ] Dasarathy et al. (2017), [Coalescent-based species tree estimation: a stochastic Farris transform](https://arxiv.org/abs/1707.04300)
 - [ ] Rusinko, McPartlon (2017), [Species tree estimation using Neighbor Joining](https://doi.org/10.1016/j.jtbi.2016.11.005)
 - [ ] Allman, Degnan, Rhodes (2018), [Species Tree Inference from Gene Splits by Unrooted STAR Methods](https://doi.org/10.1109/TCBB.2016.2604812)
@@ -273,6 +276,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Legried et al. (2021), [Polynomial-Time Statistical Estimation of Species Trees Under Gene Duplication and Loss](https://doi.org/10.1089/cmb.2020.0424), partly covered by lean4-ectoblob
 - [ ] Markin, Eulenstein (2021), [Quartet-Based Inference Is Statistically Consistent Under the Unified Duplication-Loss-Coalescence Model](https://doi.org/10.1093/bioinformatics/btab414)
 - [ ] Li et al. (2021), [The Multilocus Multispecies Coalescent: A Flexible New Model of Gene Family Evolution](https://doi.org/10.1093/sysbio/syaa084)
+- [ ] Willson, Roddur, Warnow (2021), [Comparing Methods for Species Tree Estimation with Gene Duplication and Loss](https://doi.org/10.1007/978-3-030-74432-8_8)
 - [ ] Zhang, Mirarab (2022), [ASTRAL-Pro 2: Ultrafast Species Tree Reconstruction from Multi-Copy Gene Family Trees](https://doi.org/10.1093/bioinformatics/btac620)
 - [ ] Mai, Mirarab (2022), [Completing gene trees without species trees in sub-quadratic time](https://doi.org/10.1093/bioinformatics/btab875)
 - [ ] Willson et al. (2022), [DISCO: Species Tree Inference Using Multicopy Gene Family Tree Decomposition](https://doi.org/10.1093/sysbio/syab070)

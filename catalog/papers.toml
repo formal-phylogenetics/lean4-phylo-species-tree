@@ -720,9 +720,22 @@ root = "Allman2013"
 status = "todo"
 
 [[paper]]
-id = "degiorgio2014"
+id = "naive-binning"
 family = 2
 order = 21
+short = "Naive binning"
+authors = "Bayzid, Warnow"
+year = "2013"
+title = "Naive binning improves phylogenomic analyses"
+url = "https://doi.org/10.1093/bioinformatics/btt394"
+kind = "method"
+root = "NaiveBinning"
+status = "todo"
+
+[[paper]]
+id = "degiorgio2014"
+family = 2
+order = 22
 authors = "DeGiorgio, Degnan"
 year = "2014"
 title = "Robustness to Divergence Time Underestimation When Inferring Species Trees from Estimated Gene Trees"
@@ -732,9 +745,22 @@ root = "DeGiorgio2014"
 status = "todo"
 
 [[paper]]
+id = "binning"
+family = 2
+order = 23
+short = "Statistical binning"
+authors = "Mirarab et al."
+year = "2014"
+title = "Statistical binning enables an accurate coalescent-based estimation of the avian tree"
+url = "https://doi.org/10.1126/science.1250463"
+kind = "method"
+root = "Binning"
+status = "todo"
+
+[[paper]]
 id = "astrid"
 family = 2
-order = 22
+order = 24
 short = "ASTRID"
 authors = "Vachaspati, Warnow"
 year = "2015"
@@ -748,7 +774,7 @@ starred = true
 [[paper]]
 id = "ullah2015"
 family = 2
-order = 23
+order = 25
 authors = "Ullah, Parviainen, Lagergren"
 year = "2015"
 title = "Species Tree Inference Using a Mixture Model"
@@ -760,7 +786,7 @@ status = "todo"
 [[paper]]
 id = "weighted-binning"
 family = 2
-order = 24
+order = 26
 short = "Weighted statistical binning"
 authors = "Bayzid et al."
 year = "2015"
@@ -769,11 +795,12 @@ url = "https://doi.org/10.1371/journal.pone.0129183"
 kind = "method"
 root = "WeightedBinning"
 status = "todo"
+builds_on = ["binning"]
 
 [[paper]]
 id = "bhattacharyya2016-accumulated"
 family = 2
-order = 25
+order = 27
 authors = "Bhattacharyya, Mukhopadhyay"
 year = "2016"
 title = "Accumulated Coalescence Rank and Excess Gene Count for Species Tree Inference"
@@ -783,9 +810,21 @@ root = "Bhattacharyya2016Accumulated"
 status = "todo"
 
 [[paper]]
+id = "mirarab2016"
+family = 2
+order = 28
+authors = "Mirarab, Bayzid, Warnow"
+year = "2016"
+title = "Evaluating Summary Methods for Multilocus Species Tree Estimation in the Presence of Incomplete Lineage Sorting"
+url = "https://doi.org/10.1093/sysbio/syu063"
+kind = "evaluation"
+root = "Mirarab2016"
+status = "todo"
+
+[[paper]]
 id = "dasarathy2017"
 family = 2
-order = 26
+order = 29
 authors = "Dasarathy et al."
 year = "2017"
 title = "Coalescent-based species tree estimation: a stochastic Farris transform"
@@ -797,7 +836,7 @@ status = "todo"
 [[paper]]
 id = "rusinko2017"
 family = 2
-order = 27
+order = 30
 authors = "Rusinko, McPartlon"
 year = "2017"
 title = "Species tree estimation using Neighbor Joining"
@@ -809,7 +848,7 @@ status = "todo"
 [[paper]]
 id = "allman2018-star"
 family = 2
-order = 28
+order = 31
 authors = "Allman, Degnan, Rhodes"
 year = "2018"
 title = "Species Tree Inference from Gene Splits by Unrooted STAR Methods"
@@ -821,7 +860,7 @@ status = "todo"
 [[paper]]
 id = "allman2018-splits"
 family = 2
-order = 29
+order = 32
 authors = "Allman, Degnan, Rhodes"
 year = "2018"
 title = "Split Probabilities and Species Tree Inference Under the Multispecies Coalescent Model"
@@ -833,7 +872,7 @@ status = "todo"
 [[paper]]
 id = "stelar"
 family = 2
-order = 30
+order = 33
 short = "STELAR"
 authors = "Islam et al."
 year = "2020"
@@ -846,7 +885,7 @@ status = "todo"
 [[paper]]
 id = "liu2023-weighted"
 family = 2
-order = 31
+order = 34
 authors = "Liu, Warnow"
 year = "2023"
 title = "Weighted ASTRID: fast and accurate species trees from weighted internode distances"
@@ -858,7 +897,7 @@ status = "todo"
 [[paper]]
 id = "dist"
 family = 2
-order = 32
+order = 35
 short = "DIST"
 authors = "de Jong, Janke"
 year = "2025"
@@ -871,7 +910,7 @@ status = "todo"
 [[paper]]
 id = "alver2025"
 family = 2
-order = 33
+order = 36
 authors = "Alver, Christensen, Degnan"
 year = "2025"
 title = "Improvement to GLASS/Maximum Tree Method of Species Tree Inference Using Measurement Error Modified Single Linkage Clustering"
@@ -883,7 +922,7 @@ status = "todo"
 [[paper]]
 id = "stelar-x"
 family = 2
-order = 34
+order = 37
 short = "STELAR-X"
 authors = "Saha, Bayzid"
 year = "2026"
@@ -897,7 +936,7 @@ builds_on = ["stelar"]
 [[paper]]
 id = "zaman2026"
 family = 2
-order = 35
+order = 38
 authors = "Zaman, Jahin Ibn Momin, Bayzid"
 year = "2026"
 title = "Triplet-Based Species Tree Estimation: Sensitivity to Gene Tree Rooting (or Lack Thereof)"
@@ -2649,9 +2688,21 @@ root = "Li2021"
 status = "todo"
 
 [[paper]]
-id = "astral-pro2"
+id = "willson2021"
 family = 5
 order = 81
+authors = "Willson, Roddur, Warnow"
+year = "2021"
+title = "Comparing Methods for Species Tree Estimation with Gene Duplication and Loss"
+url = "https://doi.org/10.1007/978-3-030-74432-8_8"
+kind = "evaluation"
+root = "Willson2021"
+status = "todo"
+
+[[paper]]
+id = "astral-pro2"
+family = 5
+order = 82
 short = "ASTRAL-Pro 2"
 authors = "Zhang, Mirarab"
 year = "2022"
@@ -2665,7 +2716,7 @@ builds_on = ["astral-pro"]
 [[paper]]
 id = "mai2022"
 family = 5
-order = 82
+order = 83
 authors = "Mai, Mirarab"
 year = "2022"
 title = "Completing gene trees without species trees in sub-quadratic time"
@@ -2677,7 +2728,7 @@ status = "todo"
 [[paper]]
 id = "disco"
 family = 5
-order = 83
+order = 84
 short = "DISCO"
 authors = "Willson et al."
 year = "2022"
@@ -2690,7 +2741,7 @@ status = "todo"
 [[paper]]
 id = "xiong2022"
 family = 5
-order = 84
+order = 85
 authors = "Xiong et al."
 year = "2022"
 title = "Species Tree Estimation and the Impact of Gene Loss Following Whole-Genome Duplication"
@@ -2702,7 +2753,7 @@ status = "todo"
 [[paper]]
 id = "hill2022"
 family = 5
-order = 85
+order = 86
 authors = "Hill, Legried, Roch"
 year = "2022"
 title = "Species Tree Estimation Under Joint Modeling of Coalescence and Duplication: Sample Complexity of Quartet Methods"
@@ -2714,7 +2765,7 @@ status = "todo"
 [[paper]]
 id = "speciesrax"
 family = 5
-order = 86
+order = 87
 short = "SpeciesRax"
 authors = "Morel et al."
 year = "2022"
@@ -2727,7 +2778,7 @@ status = "todo"
 [[paper]]
 id = "bayzid2023"
 family = 5
-order = 87
+order = 88
 authors = "Bayzid"
 year = "2023"
 title = "Inferring Optimal Species Trees in the Presence of Gene Duplication and Loss: Beyond Rooted Gene Trees"
@@ -2739,7 +2790,7 @@ status = "todo"
 [[paper]]
 id = "soewongsono2023"
 family = 5
-order = 88
+order = 89
 authors = "Soewongsono et al."
 year = "2025"
 title = "Matrix-analytic Methods for the Evolution of Species Trees, Gene Trees, and Their Reconciliation"
@@ -2751,7 +2802,7 @@ status = "todo"
 [[paper]]
 id = "alerax"
 family = 5
-order = 89
+order = 90
 short = "AleRax"
 authors = "Morel et al."
 year = "2024"
@@ -2764,7 +2815,7 @@ status = "todo"
 [[paper]]
 id = "sanchez2024"
 family = 5
-order = 90
+order = 91
 authors = "Sánchez et al."
 year = "2025"
 title = "The path-label reconciliation (PLR) dissimilarity measure for gene trees"
@@ -2776,7 +2827,7 @@ status = "todo"
 [[paper]]
 id = "rafi2025"
 family = 5
-order = 91
+order = 92
 authors = "Rafi et al."
 year = "2025"
 title = "Highly Accurate Species Tree Inference from Orthologs and Paralogs through Scalable Quartet Amalgamation"
@@ -2788,7 +2839,7 @@ status = "todo"
 [[paper]]
 id = "duploss2"
 family = 5
-order = 92
+order = 93
 short = "DupLoss-2"
 authors = "Parsons, Bansal"
 year = "2026"
@@ -2801,7 +2852,7 @@ status = "todo"
 [[paper]]
 id = "parsons2026"
 family = 5
-order = 93
+order = 94
 authors = "Parsons et al."
 year = "2026"
 title = "On correctness of gene tree tagging under a unified model of gene duplication, loss, and coalescence"
@@ -2813,7 +2864,7 @@ status = "todo"
 [[paper]]
 id = "orthogarden"
 family = 5
-order = 94
+order = 95
 short = "OrthoGarden"
 authors = "Turner et al."
 year = "2026"
@@ -2826,7 +2877,7 @@ status = "todo"
 [[paper]]
 id = "splitaligner"
 family = 5
-order = 95
+order = 96
 short = "SplitAligner"
 authors = "Wu"
 year = "2026"
