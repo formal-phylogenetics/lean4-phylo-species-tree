@@ -27,14 +27,14 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Quartet inference](#1-quartet-inference) | 29 | 0 | 0 | 2 | 27 |
-| [2. Other summary methods](#2-other-summary-methods) | 34 | 0 | 0 | 0 | 34 |
+| [1. Quartet inference](#1-quartet-inference) | 30 | 0 | 0 | 2 | 28 |
+| [2. Other summary methods](#2-other-summary-methods) | 35 | 0 | 0 | 0 | 35 |
 | [3. Direct sequence-based inference](#3-direct-sequence-based-inference) | 17 | 0 | 0 | 0 | 17 |
-| [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 42 | 0 | 0 | 0 | 42 |
-| [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 94 | 0 | 0 | 1 | 93 |
-| [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 23 | 0 | 0 | 0 | 23 |
-| [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 38 | 0 | 0 | 0 | 38 |
-| **All** | **277** | **0** | **0** | **3** | **274** |
+| [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 43 | 0 | 0 | 0 | 43 |
+| [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 95 | 0 | 0 | 1 | 94 |
+| [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 27 | 0 | 0 | 0 | 27 |
+| [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 46 | 0 | 0 | 0 | 46 |
+| **All** | **293** | **0** | **0** | **3** | **290** |
 
 <!-- END catalog:summary -->
 
@@ -60,6 +60,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Kreidl (2011), [Estimating Species Trees from Quartet Gene Tree Distributions under the Coalescent Model](https://arxiv.org/abs/1108.1628)
 - [ ] ★ Mirarab et al. (2014), [ASTRAL: Genome-Scale Coalescent-Based Species Tree Estimation](https://doi.org/10.1093/bioinformatics/btu462), partly covered by lean4-phylogenetics
 - [ ] Mirarab, Warnow (2015), [ASTRAL-II: Coalescent-Based Species Tree Estimation with Many Hundreds of Taxa and Thousands of Genes](https://doi.org/10.1093/bioinformatics/btv234)
+- [ ] Chou et al. (2015), [A comparative study of SVDquartets and other coalescent-based species tree estimation methods](https://doi.org/10.1186/1471-2164-16-s10-s2)
 - [ ] Sayyari, Mirarab (2016), [Anchoring Quartet-Based Phylogenetic Distances and Applications to Species Tree Reconstruction](https://doi.org/10.1186/s12864-016-3098-z)
 - [ ] ★ Zhang et al. (2018), [ASTRAL-III: Polynomial Time Species Tree Reconstruction from Partially Resolved Gene Trees](https://doi.org/10.1186/s12859-018-2129-y)
 - [ ] Davidson et al. (2018), [Efficient Quartet Representations of Trees and Applications to Supertree and Summary Methods](https://doi.org/10.1109/tcbb.2016.2638911)
@@ -111,6 +112,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] DeGiorgio, Degnan (2014), [Robustness to Divergence Time Underestimation When Inferring Species Trees from Estimated Gene Trees](https://doi.org/10.1093/sysbio/syt059)
 - [ ] ★ Vachaspati, Warnow (2015), [ASTRID: Accurate Species Trees from Internode Distances](https://doi.org/10.1186/1471-2164-16-S10-S3)
 - [ ] Ullah, Parviainen, Lagergren (2015), [Species Tree Inference Using a Mixture Model](https://doi.org/10.1093/molbev/msv115)
+- [ ] Bayzid et al. (2015), [Weighted Statistical Binning: Enabling Statistically Consistent Genome-Scale Phylogenetic Analyses](https://doi.org/10.1371/journal.pone.0129183)
 - [ ] Bhattacharyya, Mukhopadhyay (2016), [Accumulated Coalescence Rank and Excess Gene Count for Species Tree Inference](https://doi.org/10.1007/978-3-319-38827-4_8)
 - [ ] Dasarathy et al. (2017), [Coalescent-based species tree estimation: a stochastic Farris transform](https://arxiv.org/abs/1707.04300)
 - [ ] Rusinko, McPartlon (2017), [Species tree estimation using Neighbor Joining](https://doi.org/10.1016/j.jtbi.2016.11.005)
@@ -160,6 +162,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Heled, Bryant, Drummond (2013), [Simulating gene trees under the multispecies coalescent and time-dependent migration](https://doi.org/10.1186/1471-2148-13-44)
 - [ ] Jones (2014), [Species delimitation and phylogeny estimation under the multispecies coalescent](https://doi.org/10.1101/010199)
 - [ ] Yang, Rannala (2014), [Unguided Species Delimitation Using DNA Sequence Data from Multiple Loci](https://doi.org/10.1093/molbev/msu279)
+- [ ] Zimmermann, Mirarab, Warnow (2014), [BBCA: Improving the scalability of *BEAST using random binning](https://doi.org/10.1186/1471-2164-15-s6-s11)
 - [ ] Staab et al. (2015), [scrm: efficiently simulating long sequences using the approximated coalescent with recombination](https://doi.org/10.1093/bioinformatics/btu861)
 - [ ] de Oliveira Martins, Posada (2017), [Species Tree Estimation from Genome-Wide Data with guenomu](https://doi.org/10.1007/978-1-4939-6622-6_18)
 - [ ] Yang (2015), [The BPP program for species tree estimation and species delimitation](https://doi.org/10.1093/czoolo/61.5.854)
@@ -254,6 +257,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Ciach, Muszewska, Górecki (2018), [Locus-aware decomposition of gene trees with respect to polytomous species trees](https://doi.org/10.1186/s13015-018-0128-1)
 - [ ] Du, Nakhleh (2018), [Species Tree and Reconciliation Estimation under a Duplication-Loss-Coalescence Model](https://doi.org/10.1145/3233547.3233600)
 - [ ] Emms, Kelly (2018), [STAG: Species Tree Inference from All Genes](https://doi.org/10.1101/267914)
+- [ ] Bayzid, Warnow (2018), [Gene tree parsimony for incomplete gene trees: addressing true biological loss](https://doi.org/10.1186/s13015-017-0120-1)
 - [ ] Geiß et al. (2020), [Best match graphs and reconciliation of gene trees with species trees](https://doi.org/10.1007/s00285-020-01469-y)
 - [ ] Kordi, Bansal (2019), [Exact Algorithms for Duplication-Transfer-Loss Reconciliation with Non-Binary Gene Trees](https://doi.org/10.1109/tcbb.2017.2710342)
 - [ ] Hasić, Tannier (2019), [Gene tree reconciliation including transfers with replacement is NP-hard and FPT](https://doi.org/10.1007/s10878-019-00396-z)
@@ -297,16 +301,20 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Tian, Kubatko (2017), [Rooting phylogenetic trees under the coalescent model using site pattern probabilities](https://doi.org/10.1186/s12862-017-1108-7)
 - [ ] Emms, Kelly (2017), [STRIDE: Species Tree Root Inference from Gene Duplication Events](https://doi.org/10.1093/molbev/msx259)
 - [ ] Sayyari, Mirarab (2018), [Testing for Polytomies in Phylogenetic Species Trees Using Quartet Frequencies](https://doi.org/10.3390/genes9030132)
+- [ ] Christensen et al. (2018), [OCTAL: Optimal Completion of gene trees in polynomial time](https://doi.org/10.1186/s13015-018-0124-5)
+- [ ] Molloy, Warnow (2018), [To Include or Not to Include: The Impact of Gene Filtering on Species Tree Estimation Methods](https://doi.org/10.1093/sysbio/syx077)
 - [ ] Gatesy et al. (2019), [Partitioned coalescence support reveals biases in species-tree methods and detects gene trees that determine phylogenomic conflicts](https://doi.org/10.1016/j.ympev.2019.106539)
 - [ ] Fang et al. (2019), [PhySpeTree: an automated pipeline for reconstructing phylogenetic species trees](https://doi.org/10.1186/s12862-019-1541-x)
 - [ ] Minh, Hahn, Lanfear (2020), [New Methods to Calculate Concordance Factors for Phylogenomic Datasets](https://doi.org/10.1093/molbev/msaa106)
 - [ ] Sanderson, McMahon, Steel (2020), [Terraces in Gene Tree Reconciliation-Based Species Tree Inference](https://doi.org/10.1101/2020.04.17.047092)
+- [ ] Christensen et al. (2020), [Non-parametric correction of estimated gene trees using TRACTION](https://doi.org/10.1186/s13015-019-0161-8)
 - [ ] Peng, Swofford, Kubatko (2022), [Estimation of speciation times under the multispecies coalescent](https://doi.org/10.1093/bioinformatics/btac679)
 - [ ] Tabatabaee, Sarker, Warnow (2022), [Quintet Rooting: Rooting Species Trees Under the Multi-Species Coalescent Model](https://doi.org/10.1093/bioinformatics/btac224)
 - [ ] Willson et al. (2023), [DISCO+QR: Rooting Species Trees in the Presence of GDL and ILS](https://doi.org/10.1093/bioadv/vbad015)
 - [ ] Adams, DeGiorgio (2023), [Likelihood-Based Tests of Species Tree Hypotheses](https://doi.org/10.1093/molbev/msad159)
 - [ ] Tabatabaee et al. (2023), [Phylogenomic Branch Length Estimation Using Quartets](https://doi.org/10.1093/bioinformatics/btad221)
 - [ ] Tabatabaee, Roch, Warnow (2023), [QR-STAR: A Polynomial-Time Statistically Consistent Method for Rooting Species Trees Under the Coalescent](https://doi.org/10.1089/cmb.2023.0185)
+- [ ] Molloy, Warnow (2023), [Large-Scale Species Tree Estimation](https://doi.org/10.2307/j.ctv2wr4wdf.8)
 - [ ] Tabatabaee et al. (2025), [Species Tree Branch Length Estimation Despite Incomplete Lineage Sorting, Duplication, and Loss](https://doi.org/10.1093/gbe/evaf200)
 - [ ] Tabatabaee, Claramunt, Mirarab (2026), [Coalescent-Based Branch Length Estimation Improves Dating of Species Trees](https://doi.org/10.1093/sysbio/syag038)
 - [ ] Holmes, Kelly (2026), [FastSpeciesTree: Fast and Scalable Species tree Inference](https://doi.org/10.64898/2026.01.20.700630)
@@ -321,6 +329,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Gent et al. (2003), [Supertree Construction with Constraint Programming](https://doi.org/10.1007/978-3-540-45193-8_63)
 - [ ] Eulenstein et al. (2004), [Performance of Flip Supertree Construction with a Heuristic Algorithm](https://doi.org/10.1080/10635150490423719)
 - [ ] Chen, Eulenstein, Fernández-Baca (2004), [Rainbow: a toolbox for phylogenetic supertree construction and analysis](https://doi.org/10.1093/bioinformatics/bth313)
+- [ ] Roshan et al. (2004), [Performance of Supertree Methods on Various Data Set Decompositions](https://doi.org/10.1007/978-1-4020-2330-9_15)
 - [ ] Creevey, McInerney (2005), [Clann: investigating phylogenetic information through supertree analyses](https://doi.org/10.1093/bioinformatics/bti020)
 - [ ] Chen et al. (2006), [Improved Heuristics for Minimum-Flip Supertree Construction](https://doi.org/10.1177/117693430600200003)
 - [ ] Chen et al. (2006), [Minimum-Flip Supertrees: Complexity and Algorithms](https://doi.org/10.1109/tcbb.2006.26)
@@ -328,10 +337,16 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Wilkinson et al. (2007), [Properties of Supertree Methods in the Consensus Setting](https://doi.org/10.1080/10635150701245370)
 - [ ] Steel, Rodrigo (2008), [Maximum likelihood supertrees](https://doi.org/10.1080/10635150802033014)
 - [ ] Ranwez, Criscuolo, Douzery (2010), [SuperTriplets: A Triplet-Based Supertree Approach to Phylogenomics](https://doi.org/10.1093/bioinformatics/btq196)
+- [ ] Swenson et al. (2010), [A simulation study comparing supertree and combined analysis methods using SMIDGen](https://doi.org/10.1186/1748-7188-5-8)
+- [ ] Swenson et al. (2011), [An experimental study of Quartets MaxCut and other supertree methods](https://doi.org/10.1186/1748-7188-6-7)
+- [ ] Yang, Warnow (2011), [Fast and accurate methods for phylogenomic analyses](https://doi.org/10.1186/1471-2105-12-s9-s4)
 - [ ] Swenson et al. (2012), [SuperFine: Fast and Accurate Supertree Estimation](https://doi.org/10.1093/sysbio/syr092)
+- [ ] Neves et al. (2012), [Parallelizing SuperFine](https://doi.org/10.1145/2245276.2231992)
+- [ ] Nguyen, Mirarab, Warnow (2012), [MRL and SuperFine+MRL: new supertree methods](https://doi.org/10.1186/1748-7188-7-3)
 - [ ] de Oliveira Martins, Mallo, Posada (2016), [A Bayesian Supertree Model for Genome-Wide Species Tree Reconstruction](https://doi.org/10.1093/sysbio/syu082)
 - [ ] Akanni et al. (2014), [L.U.St: a tool for approximated maximum likelihood supertree reconstruction](https://doi.org/10.1186/1471-2105-15-183)
 - [ ] Whidden, Zeh, Beiko (2014), [Supertrees Based on the Subtree Prune-and-Regraft Distance](https://doi.org/10.1093/sysbio/syu023)
+- [ ] Bayzid, Hunt, Warnow (2014), [Disk covering methods improve phylogenomic analyses](https://doi.org/10.1186/1471-2164-15-s6-s7)
 - [ ] Bhattacharyya, Mukhopadhyay (2015), [Couplet Supertree Based Species Tree Estimation](https://doi.org/10.1007/978-3-319-19048-8_5)
 - [ ] Bhattacharyya, Mukhopadhyay (2016), [COSPEDTree-II: Improved couplet based phylogenetic supertree](https://doi.org/10.1109/bibm.2016.7822499)
 - [ ] Redelings, Holder (2017), [A supertree pipeline for summarizing phylogenetic and taxonomic information for millions of species](https://doi.org/10.7717/peerj.3058)
@@ -346,6 +361,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Yu et al. (2020), [Advancing Divide-And-Conquer Phylogeny Estimation Using Robinson-Foulds Supertrees](https://doi.org/10.4230/LIPIcs.WABI.2020.15)
 - [ ] Smirnov, Warnow (2020), [Unblended disjoint tree merging using GTM improves species tree estimation](https://doi.org/10.1186/s12864-020-6605-1)
 - [ ] Dinh, Ho (2021), [Convergence of maximum likelihood supertree reconstruction](https://doi.org/10.3934/math.2021513)
+- [ ] Yu et al. (2021), [Using Robinson-Foulds supertrees in divide-and-conquer phylogeny estimation](https://doi.org/10.1186/s13015-021-00189-2)
 - [ ] Morel, Williams, Stamatakis (2023), [Asteroid: a new algorithm to infer species trees from gene trees under high proportions of missing data](https://doi.org/10.1093/bioinformatics/btac832)
 - [ ] Jansson, Mampentzidis, Sandhya (2023), [Building a small and informative phylogenetic supertree](https://doi.org/10.1016/j.ic.2023.105082)
 - [ ] Redelings, Holder (2024), [Speeding up iterative applications of the BUILD supertree algorithm](https://doi.org/10.7717/peerj.16624)

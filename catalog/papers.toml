@@ -16,7 +16,10 @@
 #   order       its place in the family, by year
 #   short       the method's name, when it has one
 #   kind        "theory" (an identifiability, consistency or characterization theorem),
-#               "theory+algorithm", or "method"
+#               "theory+algorithm", "theory+method", "method", "evaluation" (a study of methods on
+#               data, with definitions or claims worth formalizing), "method+evaluation",
+#               "theory+evaluation", or "survey" (a synthesis of a field or a problem: its results,
+#               methods and open questions)
 #   root        the Lean package, the root of its code and, by default, the paper's name: the
 #               method's name, otherwise first author and year (lean4-phylogenetics'
 #               docs/CONVENTIONS.md, Section 2)
@@ -123,9 +126,21 @@ status = "todo"
 builds_on = ["astral"]
 
 [[paper]]
-id = "distique"
+id = "chou2015"
 family = 1
 order = 5
+authors = "Chou et al."
+year = "2015"
+title = "A comparative study of SVDquartets and other coalescent-based species tree estimation methods"
+url = "https://doi.org/10.1186/1471-2164-16-s10-s2"
+kind = "evaluation"
+root = "Chou2015"
+status = "todo"
+
+[[paper]]
+id = "distique"
+family = 1
+order = 6
 short = "DISTIQUE"
 authors = "Sayyari, Mirarab"
 year = "2016"
@@ -138,7 +153,7 @@ status = "todo"
 [[paper]]
 id = "astral-iii"
 family = 1
-order = 6
+order = 7
 short = "ASTRAL-III"
 authors = "Zhang et al."
 year = "2018"
@@ -153,7 +168,7 @@ builds_on = ["astral-ii"]
 [[paper]]
 id = "davidson2018"
 family = 1
-order = 7
+order = 8
 authors = "Davidson et al."
 year = "2018"
 title = "Efficient Quartet Representations of Trees and Applications to Supertree and Summary Methods"
@@ -165,7 +180,7 @@ status = "todo"
 [[paper]]
 id = "shekhar2018"
 family = 1
-order = 8
+order = 9
 authors = "Shekhar, Roch, Mirarab"
 year = "2018"
 title = "Species Tree Estimation Using ASTRAL: How Many Genes Are Enough?"
@@ -178,7 +193,7 @@ starred = true
 [[paper]]
 id = "astral-mp"
 family = 1
-order = 9
+order = 10
 short = "ASTRAL-MP"
 authors = "Yin, Zhang, Mirarab"
 year = "2019"
@@ -192,7 +207,7 @@ builds_on = ["astral-iii"]
 [[paper]]
 id = "astral-multi"
 family = 1
-order = 10
+order = 11
 short = "ASTRAL-multi"
 authors = "Rabiee, Sayyari, Mirarab"
 year = "2019"
@@ -206,7 +221,7 @@ builds_on = ["astral"]
 [[paper]]
 id = "rabiee2020"
 family = 1
-order = 11
+order = 12
 authors = "Rabiee, Mirarab"
 year = "2020"
 title = "Forcing External Constraints on Tree Inference Using ASTRAL"
@@ -219,7 +234,7 @@ builds_on = ["astral"]
 [[paper]]
 id = "mscquartets"
 family = 1
-order = 12
+order = 13
 short = "MSCquartets"
 authors = "Rhodes et al."
 year = "2021"
@@ -232,7 +247,7 @@ status = "todo"
 [[paper]]
 id = "rhodes2020"
 family = 1
-order = 13
+order = 14
 authors = "Rhodes"
 year = "2020"
 title = "Topological Metrizations of Trees, and New Quartet Methods of Tree Inference"
@@ -247,7 +262,7 @@ covered_by = [
 [[paper]]
 id = "fastral"
 family = 1
-order = 14
+order = 15
 short = "FASTRAL"
 authors = "Dibaeinia, Tabe-Bordbar, Warnow"
 year = "2021"
@@ -260,7 +275,7 @@ status = "todo"
 [[paper]]
 id = "wqfm"
 family = 1
-order = 15
+order = 16
 short = "wQFM"
 authors = "Mahbub et al."
 year = "2021"
@@ -274,7 +289,7 @@ builds_on = ["qfm"]
 [[paper]]
 id = "liu2022"
 family = 1
-order = 16
+order = 17
 authors = "Liu, Warnow"
 year = "2022"
 title = "Scalable Species Tree Inference with External Constraints"
@@ -286,7 +301,7 @@ status = "todo"
 [[paper]]
 id = "chan2022"
 family = 1
-order = 17
+order = 18
 authors = "Chan, Li, Scornavacca"
 year = "2022"
 title = "The Large-Sample Asymptotic Behaviour of Quartet-Based Summary Methods for Species Tree Inference"
@@ -298,7 +313,7 @@ status = "todo"
 [[paper]]
 id = "wastral"
 family = 1
-order = 18
+order = 19
 short = "wASTRAL"
 authors = "Zhang, Mirarab"
 year = "2022"
@@ -311,7 +326,7 @@ status = "todo"
 [[paper]]
 id = "tree-qmc"
 family = 1
-order = 19
+order = 20
 short = "TREE-QMC"
 authors = "Han, Molloy"
 year = "2023"
@@ -326,7 +341,7 @@ builds_on = ["qmc"]
 [[paper]]
 id = "qt-weaver"
 family = 1
-order = 20
+order = 21
 short = "QT-WEAVER"
 authors = "Hasan, Sohaib, Bayzid"
 year = "2026"
@@ -339,7 +354,7 @@ status = "todo"
 [[paper]]
 id = "wqfm-tree"
 family = 1
-order = 21
+order = 22
 short = "wQFM-TREE"
 authors = "Rafi et al."
 year = "2025"
@@ -352,7 +367,7 @@ status = "todo"
 [[paper]]
 id = "aster"
 family = 1
-order = 22
+order = 23
 short = "ASTER"
 authors = "Zhang, Nielsen, Mirarab"
 year = "2025"
@@ -365,7 +380,7 @@ status = "todo"
 [[paper]]
 id = "weighted-tree-qmc"
 family = 1
-order = 23
+order = 24
 short = "weighted TREE-QMC"
 authors = "Han, Molloy"
 year = "2025"
@@ -379,7 +394,7 @@ builds_on = ["tree-qmc"]
 [[paper]]
 id = "hasan2025"
 family = 1
-order = 24
+order = 25
 authors = "Bin Hasan et al."
 year = "2025"
 title = "Leveraging Weighted Quartet Distributions for Enhanced Species Tree Inference from Genome-Wide Data"
@@ -391,7 +406,7 @@ status = "todo"
 [[paper]]
 id = "pickme"
 family = 1
-order = 25
+order = 26
 short = "PickMe"
 authors = "Rusinko et al."
 year = "2025"
@@ -404,7 +419,7 @@ status = "todo"
 [[paper]]
 id = "astral-x"
 family = 1
-order = 26
+order = 27
 short = "ASTRAL-X"
 authors = "Saha, Bayzid"
 year = "2026"
@@ -417,7 +432,7 @@ status = "todo"
 [[paper]]
 id = "qraft"
 family = 1
-order = 27
+order = 28
 short = "QRAFT"
 authors = "Rahman, Saha, Bayzid"
 year = "2026"
@@ -430,7 +445,7 @@ status = "todo"
 [[paper]]
 id = "quanta"
 family = 1
-order = 28
+order = 29
 short = "QUANTA"
 authors = "Mondal, Bayzid"
 year = "2026"
@@ -443,7 +458,7 @@ status = "todo"
 [[paper]]
 id = "steq"
 family = 1
-order = 29
+order = 30
 short = "STEQ"
 authors = "Saha et al."
 year = "2026"
@@ -743,9 +758,22 @@ root = "Ullah2015"
 status = "todo"
 
 [[paper]]
-id = "bhattacharyya2016-accumulated"
+id = "weighted-binning"
 family = 2
 order = 24
+short = "Weighted statistical binning"
+authors = "Bayzid et al."
+year = "2015"
+title = "Weighted Statistical Binning: Enabling Statistically Consistent Genome-Scale Phylogenetic Analyses"
+url = "https://doi.org/10.1371/journal.pone.0129183"
+kind = "method"
+root = "WeightedBinning"
+status = "todo"
+
+[[paper]]
+id = "bhattacharyya2016-accumulated"
+family = 2
+order = 25
 authors = "Bhattacharyya, Mukhopadhyay"
 year = "2016"
 title = "Accumulated Coalescence Rank and Excess Gene Count for Species Tree Inference"
@@ -757,7 +785,7 @@ status = "todo"
 [[paper]]
 id = "dasarathy2017"
 family = 2
-order = 25
+order = 26
 authors = "Dasarathy et al."
 year = "2017"
 title = "Coalescent-based species tree estimation: a stochastic Farris transform"
@@ -769,7 +797,7 @@ status = "todo"
 [[paper]]
 id = "rusinko2017"
 family = 2
-order = 26
+order = 27
 authors = "Rusinko, McPartlon"
 year = "2017"
 title = "Species tree estimation using Neighbor Joining"
@@ -781,7 +809,7 @@ status = "todo"
 [[paper]]
 id = "allman2018-star"
 family = 2
-order = 27
+order = 28
 authors = "Allman, Degnan, Rhodes"
 year = "2018"
 title = "Species Tree Inference from Gene Splits by Unrooted STAR Methods"
@@ -793,7 +821,7 @@ status = "todo"
 [[paper]]
 id = "allman2018-splits"
 family = 2
-order = 28
+order = 29
 authors = "Allman, Degnan, Rhodes"
 year = "2018"
 title = "Split Probabilities and Species Tree Inference Under the Multispecies Coalescent Model"
@@ -805,7 +833,7 @@ status = "todo"
 [[paper]]
 id = "stelar"
 family = 2
-order = 29
+order = 30
 short = "STELAR"
 authors = "Islam et al."
 year = "2020"
@@ -818,7 +846,7 @@ status = "todo"
 [[paper]]
 id = "liu2023-weighted"
 family = 2
-order = 30
+order = 31
 authors = "Liu, Warnow"
 year = "2023"
 title = "Weighted ASTRID: fast and accurate species trees from weighted internode distances"
@@ -830,7 +858,7 @@ status = "todo"
 [[paper]]
 id = "dist"
 family = 2
-order = 31
+order = 32
 short = "DIST"
 authors = "de Jong, Janke"
 year = "2025"
@@ -843,7 +871,7 @@ status = "todo"
 [[paper]]
 id = "alver2025"
 family = 2
-order = 32
+order = 33
 authors = "Alver, Christensen, Degnan"
 year = "2025"
 title = "Improvement to GLASS/Maximum Tree Method of Species Tree Inference Using Measurement Error Modified Single Linkage Clustering"
@@ -855,7 +883,7 @@ status = "todo"
 [[paper]]
 id = "stelar-x"
 family = 2
-order = 33
+order = 34
 short = "STELAR-X"
 authors = "Saha, Bayzid"
 year = "2026"
@@ -869,7 +897,7 @@ builds_on = ["stelar"]
 [[paper]]
 id = "zaman2026"
 family = 2
-order = 34
+order = 35
 authors = "Zaman, Jahin Ibn Momin, Bayzid"
 year = "2026"
 title = "Triplet-Based Species Tree Estimation: Sensitivity to Gene Tree Rooting (or Lack Thereof)"
@@ -1291,9 +1319,22 @@ root = "Yang2014"
 status = "todo"
 
 [[paper]]
-id = "staab2015"
+id = "bbca"
 family = 4
 order = 16
+short = "BBCA"
+authors = "Zimmermann, Mirarab, Warnow"
+year = "2014"
+title = "BBCA: Improving the scalability of *BEAST using random binning"
+url = "https://doi.org/10.1186/1471-2164-15-s6-s11"
+kind = "method"
+root = "Bbca"
+status = "todo"
+
+[[paper]]
+id = "staab2015"
+family = 4
+order = 17
 authors = "Staab et al."
 year = "2015"
 title = "scrm: efficiently simulating long sequences using the approximated coalescent with recombination"
@@ -1305,7 +1346,7 @@ status = "todo"
 [[paper]]
 id = "martins2015"
 family = 4
-order = 17
+order = 18
 authors = "de Oliveira Martins, Posada"
 year = "2017"
 title = "Species Tree Estimation from Genome-Wide Data with guenomu"
@@ -1317,7 +1358,7 @@ status = "todo"
 [[paper]]
 id = "yang2015"
 family = 4
-order = 18
+order = 19
 authors = "Yang"
 year = "2015"
 title = "The BPP program for species tree estimation and species delimitation"
@@ -1329,7 +1370,7 @@ status = "todo"
 [[paper]]
 id = "wu2016"
 family = 4
-order = 19
+order = 20
 authors = "Wu"
 year = "2016"
 title = "An algorithm for computing the gene tree probability under the multispecies coalescent and its application in the inference of population tree"
@@ -1341,7 +1382,7 @@ status = "todo"
 [[paper]]
 id = "jones2017"
 family = 4
-order = 20
+order = 21
 authors = "Jones"
 year = "2017"
 title = "Algorithmic Improvements to Species Delimitation and Phylogeny Estimation Under the Multispecies Coalescent"
@@ -1353,7 +1394,7 @@ status = "todo"
 [[paper]]
 id = "jones2017-divergence"
 family = 4
-order = 21
+order = 22
 authors = "Jones"
 year = "2019"
 title = "Divergence Estimation in the Presence of Incomplete Lineage Sorting and Migration"
@@ -1365,7 +1406,7 @@ status = "todo"
 [[paper]]
 id = "rannala2017"
 family = 4
-order = 22
+order = 23
 authors = "Rannala, Yang"
 year = "2017"
 title = "Efficient Bayesian Species Tree Inference Under the Multispecies Coalescent"
@@ -1377,7 +1418,7 @@ status = "todo"
 [[paper]]
 id = "alanzi2017"
 family = 4
-order = 23
+order = 24
 authors = "Alanzi, Degnan"
 year = "2017"
 title = "Inferring rooted species trees from unrooted gene trees using approximate Bayesian computation"
@@ -1389,7 +1430,7 @@ status = "todo"
 [[paper]]
 id = "starbeast2"
 family = 4
-order = 24
+order = 25
 short = "StarBEAST2"
 authors = "Ogilvie, Bouckaert, Drummond"
 year = "2017"
@@ -1403,7 +1444,7 @@ builds_on = ["starbeast"]
 [[paper]]
 id = "stells2"
 family = 4
-order = 25
+order = 26
 short = "STELLS2"
 authors = "Pei, Wu"
 year = "2017"
@@ -1417,7 +1458,7 @@ builds_on = ["stells"]
 [[paper]]
 id = "hey2018"
 family = 4
-order = 26
+order = 27
 authors = "Hey et al."
 year = "2018"
 title = "Phylogeny Estimation by Integration over Isolation with Migration Models"
@@ -1429,7 +1470,7 @@ status = "todo"
 [[paper]]
 id = "bpp"
 family = 4
-order = 27
+order = 28
 short = "BPP"
 authors = "Flouri et al."
 year = "2018"
@@ -1442,7 +1483,7 @@ status = "todo"
 [[paper]]
 id = "wang2018"
 family = 4
-order = 28
+order = 29
 authors = "Wang, Nakhleh"
 year = "2018"
 title = "Towards an accurate and efficient heuristic for species/gene tree co‐estimation"
@@ -1454,7 +1495,7 @@ status = "todo"
 [[paper]]
 id = "coal-phyre"
 family = 4
-order = 29
+order = 30
 short = "COAL_PHYRE"
 authors = "Guerra, Nielsen"
 year = "2020"
@@ -1467,7 +1508,7 @@ status = "todo"
 [[paper]]
 id = "koch2020"
 family = 4
-order = 30
+order = 31
 authors = "Koch, DeGiorgio"
 year = "2020"
 title = "Maximum Likelihood Estimation of Species Trees from Gene Trees in the Presence of Ancestral Population Structure"
@@ -1479,7 +1520,7 @@ status = "todo"
 [[paper]]
 id = "wang2020"
 family = 4
-order = 31
+order = 32
 authors = "Wang, Ogilvie, Nakhleh"
 year = "2020"
 title = "Practical Speedup of Bayesian Inference of Species Phylogenies by Restricting the Space of Gene Trees"
@@ -1491,7 +1532,7 @@ status = "todo"
 [[paper]]
 id = "pranc"
 family = 4
-order = 32
+order = 33
 short = "PRANC"
 authors = "Kim, Degnan"
 year = "2020"
@@ -1504,7 +1545,7 @@ status = "todo"
 [[paper]]
 id = "stoltz2021"
 family = 4
-order = 33
+order = 34
 authors = "Stoltz et al."
 year = "2021"
 title = "Bayesian Inference of Species Trees using Diffusion Models"
@@ -1516,7 +1557,7 @@ status = "todo"
 [[paper]]
 id = "bouckaert2022"
 family = 4
-order = 34
+order = 35
 authors = "Bouckaert"
 year = "2022"
 title = "An Efficient Coalescent Epoch Model for Bayesian Phylogenetic Inference"
@@ -1528,7 +1569,7 @@ status = "todo"
 [[paper]]
 id = "flouri2022"
 family = 4
-order = 35
+order = 36
 authors = "Flouri et al."
 year = "2022"
 title = "Bayesian Phylogenetic Inference using Relaxed-clocks and the Multispecies Coalescent"
@@ -1540,7 +1581,7 @@ status = "todo"
 [[paper]]
 id = "quco"
 family = 4
-order = 36
+order = 37
 short = "QuCo"
 authors = "Rabiee, Mirarab"
 year = "2022"
@@ -1553,7 +1594,7 @@ status = "todo"
 [[paper]]
 id = "starbeast3"
 family = 4
-order = 37
+order = 38
 short = "StarBeast3"
 authors = "Douglas, Jiménez-Silva, Bouckaert"
 year = "2022"
@@ -1567,7 +1608,7 @@ builds_on = ["starbeast2"]
 [[paper]]
 id = "flouri2023"
 family = 4
-order = 38
+order = 39
 authors = "Flouri et al."
 year = "2023"
 title = "Efficient Bayesian inference under the multispecies coalescent with migration"
@@ -1579,7 +1620,7 @@ status = "todo"
 [[paper]]
 id = "chen2025"
 family = 4
-order = 39
+order = 40
 authors = "Chen, Kubatko"
 year = "2025"
 title = "Composite Likelihood Adjustment in Bayesian Inference for Estimating Species Tree Parameters Under the Multispecies Coalescent"
@@ -1591,7 +1632,7 @@ status = "todo"
 [[paper]]
 id = "zhu2025"
 family = 4
-order = 40
+order = 41
 authors = "Zhu, Höhna"
 year = "2025"
 title = "Two-Step Species Tree Inference Under the Multispecies Coalescent Using Full-Likelihood"
@@ -1603,7 +1644,7 @@ status = "todo"
 [[paper]]
 id = "shao2026"
 family = 4
-order = 41
+order = 42
 authors = "Shao et al."
 year = "2026"
 title = "Parallel algorithms for phylogenetic inference under a structured coalescent approximation"
@@ -1615,7 +1656,7 @@ status = "todo"
 [[paper]]
 id = "flouri2026"
 family = 4
-order = 42
+order = 43
 authors = "Flouri et al."
 year = "2026"
 title = "Scaling up Bayesian population phylogenomics through virtual dimension reduction"
@@ -2407,9 +2448,21 @@ root = "Stag"
 status = "todo"
 
 [[paper]]
-id = "gei2019"
+id = "bayzid2018"
 family = 5
 order = 65
+authors = "Bayzid, Warnow"
+year = "2018"
+title = "Gene tree parsimony for incomplete gene trees: addressing true biological loss"
+url = "https://doi.org/10.1186/s13015-017-0120-1"
+kind = "theory+algorithm"
+root = "Bayzid2018"
+status = "todo"
+
+[[paper]]
+id = "gei2019"
+family = 5
+order = 66
 authors = "Geiß et al."
 year = "2020"
 title = "Best match graphs and reconciliation of gene trees with species trees"
@@ -2421,7 +2474,7 @@ status = "todo"
 [[paper]]
 id = "kordi2019"
 family = 5
-order = 66
+order = 67
 authors = "Kordi, Bansal"
 year = "2019"
 title = "Exact Algorithms for Duplication-Transfer-Loss Reconciliation with Non-Binary Gene Trees"
@@ -2433,7 +2486,7 @@ status = "todo"
 [[paper]]
 id = "hasic2019-gene"
 family = 5
-order = 67
+order = 68
 authors = "Hasić, Tannier"
 year = "2019"
 title = "Gene tree reconciliation including transfers with replacement is NP-hard and FPT"
@@ -2445,7 +2498,7 @@ status = "todo"
 [[paper]]
 id = "hasic2019-species"
 family = 5
-order = 68
+order = 69
 authors = "Hasić, Tannier"
 year = "2019"
 title = "Gene tree species tree reconciliation with gene conversion"
@@ -2457,7 +2510,7 @@ status = "todo"
 [[paper]]
 id = "orthofinder"
 family = 5
-order = 69
+order = 70
 short = "OrthoFinder"
 authors = "Emms, Kelly"
 year = "2019"
@@ -2471,7 +2524,7 @@ starred = true
 [[paper]]
 id = "astral-pro"
 family = 5
-order = 70
+order = 71
 short = "ASTRAL-Pro"
 authors = "Zhang et al."
 year = "2020"
@@ -2486,7 +2539,7 @@ builds_on = ["astral"]
 [[paper]]
 id = "kamela2020"
 family = 5
-order = 71
+order = 72
 authors = "Kuitche Kamela et al."
 year = "2020"
 title = "Choosing representative proteins based on splicing structure similarity improves the accuracy of gene tree reconstruction"
@@ -2498,7 +2551,7 @@ status = "todo"
 [[paper]]
 id = "fastmulrfs"
 family = 5
-order = 72
+order = 73
 short = "FastMulRFS"
 authors = "Molloy, Warnow"
 year = "2020"
@@ -2511,7 +2564,7 @@ status = "todo"
 [[paper]]
 id = "kordi2020"
 family = 5
-order = 73
+order = 74
 authors = "Kordi, Kundu, Bansal"
 year = "2020"
 title = "On Inferring Additive and Replacing Horizontal Gene Transfers Through Phylogenetic Reconciliation"
@@ -2523,7 +2576,7 @@ status = "todo"
 [[paper]]
 id = "lafond2020"
 family = 5
-order = 74
+order = 75
 authors = "Lafond, Hellmuth"
 year = "2020"
 title = "Reconstruction of time-consistent species trees"
@@ -2535,7 +2588,7 @@ status = "todo"
 [[paper]]
 id = "anselmetti2021"
 family = 5
-order = 75
+order = 76
 authors = "Anselmetti et al."
 year = "2021"
 title = "Gene tree and species tree reconciliation with endosymbiotic gene transfer"
@@ -2547,7 +2600,7 @@ status = "todo"
 [[paper]]
 id = "schaller2021"
 family = 5
-order = 76
+order = 77
 authors = "Schaller, Hellmuth, Stadler"
 year = "2021"
 title = "Orientation of Fitch Graphs and Detection of Horizontal Gene Transfer in Gene Trees"
@@ -2559,7 +2612,7 @@ status = "todo"
 [[paper]]
 id = "legried2021"
 family = 5
-order = 77
+order = 78
 authors = "Legried et al."
 year = "2021"
 title = "Polynomial-Time Statistical Estimation of Species Trees Under Gene Duplication and Loss"
@@ -2574,7 +2627,7 @@ covered_by = [
 [[paper]]
 id = "markin2021"
 family = 5
-order = 78
+order = 79
 authors = "Markin, Eulenstein"
 year = "2021"
 title = "Quartet-Based Inference Is Statistically Consistent Under the Unified Duplication-Loss-Coalescence Model"
@@ -2586,7 +2639,7 @@ status = "todo"
 [[paper]]
 id = "li2021"
 family = 5
-order = 79
+order = 80
 authors = "Li et al."
 year = "2021"
 title = "The Multilocus Multispecies Coalescent: A Flexible New Model of Gene Family Evolution"
@@ -2598,7 +2651,7 @@ status = "todo"
 [[paper]]
 id = "astral-pro2"
 family = 5
-order = 80
+order = 81
 short = "ASTRAL-Pro 2"
 authors = "Zhang, Mirarab"
 year = "2022"
@@ -2612,7 +2665,7 @@ builds_on = ["astral-pro"]
 [[paper]]
 id = "mai2022"
 family = 5
-order = 81
+order = 82
 authors = "Mai, Mirarab"
 year = "2022"
 title = "Completing gene trees without species trees in sub-quadratic time"
@@ -2624,7 +2677,7 @@ status = "todo"
 [[paper]]
 id = "disco"
 family = 5
-order = 82
+order = 83
 short = "DISCO"
 authors = "Willson et al."
 year = "2022"
@@ -2637,7 +2690,7 @@ status = "todo"
 [[paper]]
 id = "xiong2022"
 family = 5
-order = 83
+order = 84
 authors = "Xiong et al."
 year = "2022"
 title = "Species Tree Estimation and the Impact of Gene Loss Following Whole-Genome Duplication"
@@ -2649,7 +2702,7 @@ status = "todo"
 [[paper]]
 id = "hill2022"
 family = 5
-order = 84
+order = 85
 authors = "Hill, Legried, Roch"
 year = "2022"
 title = "Species Tree Estimation Under Joint Modeling of Coalescence and Duplication: Sample Complexity of Quartet Methods"
@@ -2661,7 +2714,7 @@ status = "todo"
 [[paper]]
 id = "speciesrax"
 family = 5
-order = 85
+order = 86
 short = "SpeciesRax"
 authors = "Morel et al."
 year = "2022"
@@ -2674,7 +2727,7 @@ status = "todo"
 [[paper]]
 id = "bayzid2023"
 family = 5
-order = 86
+order = 87
 authors = "Bayzid"
 year = "2023"
 title = "Inferring Optimal Species Trees in the Presence of Gene Duplication and Loss: Beyond Rooted Gene Trees"
@@ -2686,7 +2739,7 @@ status = "todo"
 [[paper]]
 id = "soewongsono2023"
 family = 5
-order = 87
+order = 88
 authors = "Soewongsono et al."
 year = "2025"
 title = "Matrix-analytic Methods for the Evolution of Species Trees, Gene Trees, and Their Reconciliation"
@@ -2698,7 +2751,7 @@ status = "todo"
 [[paper]]
 id = "alerax"
 family = 5
-order = 88
+order = 89
 short = "AleRax"
 authors = "Morel et al."
 year = "2024"
@@ -2711,7 +2764,7 @@ status = "todo"
 [[paper]]
 id = "sanchez2024"
 family = 5
-order = 89
+order = 90
 authors = "Sánchez et al."
 year = "2025"
 title = "The path-label reconciliation (PLR) dissimilarity measure for gene trees"
@@ -2723,7 +2776,7 @@ status = "todo"
 [[paper]]
 id = "rafi2025"
 family = 5
-order = 90
+order = 91
 authors = "Rafi et al."
 year = "2025"
 title = "Highly Accurate Species Tree Inference from Orthologs and Paralogs through Scalable Quartet Amalgamation"
@@ -2735,7 +2788,7 @@ status = "todo"
 [[paper]]
 id = "duploss2"
 family = 5
-order = 91
+order = 92
 short = "DupLoss-2"
 authors = "Parsons, Bansal"
 year = "2026"
@@ -2748,7 +2801,7 @@ status = "todo"
 [[paper]]
 id = "parsons2026"
 family = 5
-order = 92
+order = 93
 authors = "Parsons et al."
 year = "2026"
 title = "On correctness of gene tree tagging under a unified model of gene duplication, loss, and coalescence"
@@ -2760,7 +2813,7 @@ status = "todo"
 [[paper]]
 id = "orthogarden"
 family = 5
-order = 93
+order = 94
 short = "OrthoGarden"
 authors = "Turner et al."
 year = "2026"
@@ -2773,7 +2826,7 @@ status = "todo"
 [[paper]]
 id = "splitaligner"
 family = 5
-order = 94
+order = 95
 short = "SplitAligner"
 authors = "Wu"
 year = "2026"
@@ -2909,9 +2962,34 @@ root = "Sayyari2018"
 status = "todo"
 
 [[paper]]
-id = "gatesy2019"
+id = "octal"
 family = 6
 order = 11
+short = "OCTAL"
+authors = "Christensen et al."
+year = "2018"
+title = "OCTAL: Optimal Completion of gene trees in polynomial time"
+url = "https://doi.org/10.1186/s13015-018-0124-5"
+kind = "theory+algorithm"
+root = "Octal"
+status = "todo"
+
+[[paper]]
+id = "molloy2018"
+family = 6
+order = 12
+authors = "Molloy, Warnow"
+year = "2018"
+title = "To Include or Not to Include: The Impact of Gene Filtering on Species Tree Estimation Methods"
+url = "https://doi.org/10.1093/sysbio/syx077"
+kind = "evaluation"
+root = "Molloy2018"
+status = "todo"
+
+[[paper]]
+id = "gatesy2019"
+family = 6
+order = 13
 authors = "Gatesy et al."
 year = "2019"
 title = "Partitioned coalescence support reveals biases in species-tree methods and detects gene trees that determine phylogenomic conflicts"
@@ -2923,7 +3001,7 @@ status = "todo"
 [[paper]]
 id = "physpetree"
 family = 6
-order = 12
+order = 14
 short = "PhySpeTree"
 authors = "Fang et al."
 year = "2019"
@@ -2936,7 +3014,7 @@ status = "todo"
 [[paper]]
 id = "minh2020"
 family = 6
-order = 13
+order = 15
 authors = "Minh, Hahn, Lanfear"
 year = "2020"
 title = "New Methods to Calculate Concordance Factors for Phylogenomic Datasets"
@@ -2948,7 +3026,7 @@ status = "todo"
 [[paper]]
 id = "sanderson2020"
 family = 6
-order = 14
+order = 16
 authors = "Sanderson, McMahon, Steel"
 year = "2020"
 title = "Terraces in Gene Tree Reconciliation-Based Species Tree Inference"
@@ -2958,9 +3036,22 @@ root = "Sanderson2020"
 status = "todo"
 
 [[paper]]
+id = "traction"
+family = 6
+order = 17
+short = "TRACTION"
+authors = "Christensen et al."
+year = "2020"
+title = "Non-parametric correction of estimated gene trees using TRACTION"
+url = "https://doi.org/10.1186/s13015-019-0161-8"
+kind = "theory+algorithm"
+root = "Traction"
+status = "todo"
+
+[[paper]]
 id = "peng2022"
 family = 6
-order = 15
+order = 18
 authors = "Peng, Swofford, Kubatko"
 year = "2022"
 title = "Estimation of speciation times under the multispecies coalescent"
@@ -2972,7 +3063,7 @@ status = "todo"
 [[paper]]
 id = "quintet-rooting"
 family = 6
-order = 16
+order = 19
 short = "Quintet Rooting"
 authors = "Tabatabaee, Sarker, Warnow"
 year = "2022"
@@ -2985,7 +3076,7 @@ status = "todo"
 [[paper]]
 id = "disco-qr"
 family = 6
-order = 17
+order = 20
 short = "DISCO+QR"
 authors = "Willson et al."
 year = "2023"
@@ -2999,7 +3090,7 @@ builds_on = ["disco", "quintet-rooting"]
 [[paper]]
 id = "adams2023"
 family = 6
-order = 18
+order = 21
 authors = "Adams, DeGiorgio"
 year = "2023"
 title = "Likelihood-Based Tests of Species Tree Hypotheses"
@@ -3011,7 +3102,7 @@ status = "todo"
 [[paper]]
 id = "castles"
 family = 6
-order = 19
+order = 22
 short = "CASTLES"
 authors = "Tabatabaee et al."
 year = "2023"
@@ -3024,7 +3115,7 @@ status = "todo"
 [[paper]]
 id = "qr-star"
 family = 6
-order = 20
+order = 23
 short = "QR-STAR"
 authors = "Tabatabaee, Roch, Warnow"
 year = "2023"
@@ -3036,9 +3127,21 @@ status = "todo"
 builds_on = ["quintet-rooting"]
 
 [[paper]]
+id = "molloy2023"
+family = 6
+order = 24
+authors = "Molloy, Warnow"
+year = "2023"
+title = "Large-Scale Species Tree Estimation"
+url = "https://doi.org/10.2307/j.ctv2wr4wdf.8"
+kind = "survey"
+root = "Molloy2023"
+status = "todo"
+
+[[paper]]
 id = "castles-pro"
 family = 6
-order = 21
+order = 25
 short = "CASTLES-Pro"
 authors = "Tabatabaee et al."
 year = "2025"
@@ -3052,7 +3155,7 @@ builds_on = ["castles"]
 [[paper]]
 id = "tabatabaee2026"
 family = 6
-order = 22
+order = 26
 authors = "Tabatabaee, Claramunt, Mirarab"
 year = "2026"
 title = "Coalescent-Based Branch Length Estimation Improves Dating of Species Trees"
@@ -3064,7 +3167,7 @@ status = "todo"
 [[paper]]
 id = "fastspeciestree"
 family = 6
-order = 23
+order = 27
 short = "FastSpeciesTree"
 authors = "Holmes, Kelly"
 year = "2026"
@@ -3177,9 +3280,21 @@ root = "Chen2004"
 status = "todo"
 
 [[paper]]
-id = "creevey2005"
+id = "roshan2004"
 family = 7
 order = 9
+authors = "Roshan et al."
+year = "2004"
+title = "Performance of Supertree Methods on Various Data Set Decompositions"
+url = "https://doi.org/10.1007/978-1-4020-2330-9_15"
+kind = "evaluation"
+root = "Roshan2004"
+status = "todo"
+
+[[paper]]
+id = "creevey2005"
+family = 7
+order = 10
 authors = "Creevey, McInerney"
 year = "2005"
 title = "Clann: investigating phylogenetic information through supertree analyses"
@@ -3191,7 +3306,7 @@ status = "todo"
 [[paper]]
 id = "chen2006-heuristics"
 family = 7
-order = 10
+order = 11
 authors = "Chen et al."
 year = "2006"
 title = "Improved Heuristics for Minimum-Flip Supertree Construction"
@@ -3203,7 +3318,7 @@ status = "todo"
 [[paper]]
 id = "chen2006-minimumflip"
 family = 7
-order = 11
+order = 12
 authors = "Chen et al."
 year = "2006"
 title = "Minimum-Flip Supertrees: Complexity and Algorithms"
@@ -3215,7 +3330,7 @@ status = "todo"
 [[paper]]
 id = "sdm"
 family = 7
-order = 12
+order = 13
 short = "SDM"
 authors = "Criscuolo et al."
 year = "2006"
@@ -3228,7 +3343,7 @@ status = "todo"
 [[paper]]
 id = "wilkinson2007"
 family = 7
-order = 13
+order = 14
 authors = "Wilkinson et al."
 year = "2007"
 title = "Properties of Supertree Methods in the Consensus Setting"
@@ -3240,7 +3355,7 @@ status = "todo"
 [[paper]]
 id = "steel2008"
 family = 7
-order = 14
+order = 15
 authors = "Steel, Rodrigo"
 year = "2008"
 title = "Maximum likelihood supertrees"
@@ -3252,7 +3367,7 @@ status = "todo"
 [[paper]]
 id = "supertriplets"
 family = 7
-order = 15
+order = 16
 short = "SuperTriplets"
 authors = "Ranwez, Criscuolo, Douzery"
 year = "2010"
@@ -3263,9 +3378,46 @@ root = "SuperTriplets"
 status = "todo"
 
 [[paper]]
+id = "smidgen"
+family = 7
+order = 17
+short = "SMIDGen"
+authors = "Swenson et al."
+year = "2010"
+title = "A simulation study comparing supertree and combined analysis methods using SMIDGen"
+url = "https://doi.org/10.1186/1748-7188-5-8"
+kind = "evaluation"
+root = "Smidgen"
+status = "todo"
+
+[[paper]]
+id = "swenson2011"
+family = 7
+order = 18
+authors = "Swenson et al."
+year = "2011"
+title = "An experimental study of Quartets MaxCut and other supertree methods"
+url = "https://doi.org/10.1186/1748-7188-6-7"
+kind = "evaluation"
+root = "Swenson2011"
+status = "todo"
+
+[[paper]]
+id = "yang2011-phylogenomic"
+family = 7
+order = 19
+authors = "Yang, Warnow"
+year = "2011"
+title = "Fast and accurate methods for phylogenomic analyses"
+url = "https://doi.org/10.1186/1471-2105-12-s9-s4"
+kind = "evaluation"
+root = "Yang2011Phylogenomic"
+status = "todo"
+
+[[paper]]
 id = "superfine"
 family = 7
-order = 16
+order = 20
 short = "SuperFine"
 authors = "Swenson et al."
 year = "2012"
@@ -3276,9 +3428,36 @@ root = "Superfine"
 status = "todo"
 
 [[paper]]
+id = "neves2012"
+family = 7
+order = 21
+authors = "Neves et al."
+year = "2012"
+title = "Parallelizing SuperFine"
+url = "https://doi.org/10.1145/2245276.2231992"
+kind = "method"
+root = "Neves2012"
+status = "todo"
+builds_on = ["superfine"]
+
+[[paper]]
+id = "mrl"
+family = 7
+order = 22
+short = "MRL"
+authors = "Nguyen, Mirarab, Warnow"
+year = "2012"
+title = "MRL and SuperFine+MRL: new supertree methods"
+url = "https://doi.org/10.1186/1748-7188-7-3"
+kind = "method"
+root = "Mrl"
+status = "todo"
+builds_on = ["superfine"]
+
+[[paper]]
 id = "martins2014"
 family = 7
-order = 17
+order = 23
 authors = "de Oliveira Martins, Mallo, Posada"
 year = "2016"
 title = "A Bayesian Supertree Model for Genome-Wide Species Tree Reconstruction"
@@ -3290,7 +3469,7 @@ status = "todo"
 [[paper]]
 id = "lust"
 family = 7
-order = 18
+order = 24
 short = "L.U.St"
 authors = "Akanni et al."
 year = "2014"
@@ -3303,7 +3482,7 @@ status = "todo"
 [[paper]]
 id = "whidden2014"
 family = 7
-order = 19
+order = 25
 authors = "Whidden, Zeh, Beiko"
 year = "2014"
 title = "Supertrees Based on the Subtree Prune-and-Regraft Distance"
@@ -3313,9 +3492,21 @@ root = "Whidden2014"
 status = "todo"
 
 [[paper]]
+id = "bayzid2014"
+family = 7
+order = 26
+authors = "Bayzid, Hunt, Warnow"
+year = "2014"
+title = "Disk covering methods improve phylogenomic analyses"
+url = "https://doi.org/10.1186/1471-2164-15-s6-s7"
+kind = "method"
+root = "Bayzid2014"
+status = "todo"
+
+[[paper]]
 id = "bhattacharyya2015"
 family = 7
-order = 20
+order = 27
 authors = "Bhattacharyya, Mukhopadhyay"
 year = "2015"
 title = "Couplet Supertree Based Species Tree Estimation"
@@ -3327,7 +3518,7 @@ status = "todo"
 [[paper]]
 id = "cospedtree-ii"
 family = 7
-order = 21
+order = 28
 short = "COSPEDTree-II"
 authors = "Bhattacharyya, Mukhopadhyay"
 year = "2016"
@@ -3340,7 +3531,7 @@ status = "todo"
 [[paper]]
 id = "redelings2017"
 family = 7
-order = 22
+order = 29
 authors = "Redelings, Holder"
 year = "2017"
 title = "A supertree pipeline for summarizing phylogenetic and taxonomic information for millions of species"
@@ -3352,7 +3543,7 @@ status = "todo"
 [[paper]]
 id = "fleischauer2017"
 family = 7
-order = 23
+order = 30
 authors = "Fleischauer, Böcker"
 year = "2017"
 title = "Bad Clade Deletion Supertrees: A Fast and Accurate Supertree Algorithm"
@@ -3364,7 +3555,7 @@ status = "todo"
 [[paper]]
 id = "fastrfs"
 family = 7
-order = 24
+order = 31
 short = "FastRFS"
 authors = "Vachaspati, Warnow"
 year = "2017"
@@ -3377,7 +3568,7 @@ status = "todo"
 [[paper]]
 id = "moon2017"
 family = 7
-order = 25
+order = 32
 authors = "Moon, Eulenstein"
 year = "2017"
 title = "Synthesizing large-scale species trees using the strict consensus approach"
@@ -3389,7 +3580,7 @@ status = "todo"
 [[paper]]
 id = "jansson2018"
 family = 7
-order = 26
+order = 33
 authors = "Jansson, Rajaby, Sung"
 year = "2018"
 title = "Minimal Phylogenetic Supertrees and Local Consensus Trees"
@@ -3401,7 +3592,7 @@ status = "todo"
 [[paper]]
 id = "siesta"
 family = 7
-order = 27
+order = 34
 short = "SIESTA"
 authors = "Vachaspati, Warnow"
 year = "2018"
@@ -3414,7 +3605,7 @@ status = "todo"
 [[paper]]
 id = "warnow2018"
 family = 7
-order = 28
+order = 35
 authors = "Warnow"
 year = "2018"
 title = "Supertree construction: opportunities and challenges"
@@ -3426,7 +3617,7 @@ status = "todo"
 [[paper]]
 id = "njmerge"
 family = 7
-order = 29
+order = 36
 short = "NJMerge"
 authors = "Molloy, Warnow"
 year = "2019"
@@ -3439,7 +3630,7 @@ status = "todo"
 [[paper]]
 id = "treemerge"
 family = 7
-order = 30
+order = 37
 short = "TreeMerge"
 authors = "Molloy, Warnow"
 year = "2019"
@@ -3452,7 +3643,7 @@ status = "todo"
 [[paper]]
 id = "yu2020"
 family = 7
-order = 31
+order = 38
 authors = "Yu et al."
 year = "2020"
 title = "Advancing Divide-And-Conquer Phylogeny Estimation Using Robinson-Foulds Supertrees"
@@ -3464,7 +3655,7 @@ status = "todo"
 [[paper]]
 id = "smirnov2020"
 family = 7
-order = 32
+order = 39
 authors = "Smirnov, Warnow"
 year = "2020"
 title = "Unblended disjoint tree merging using GTM improves species tree estimation"
@@ -3476,7 +3667,7 @@ status = "todo"
 [[paper]]
 id = "dinh2021"
 family = 7
-order = 33
+order = 40
 authors = "Dinh, Ho"
 year = "2021"
 title = "Convergence of maximum likelihood supertree reconstruction"
@@ -3486,9 +3677,21 @@ root = "Dinh2021"
 status = "todo"
 
 [[paper]]
+id = "yu2021"
+family = 7
+order = 41
+authors = "Yu et al."
+year = "2021"
+title = "Using Robinson-Foulds supertrees in divide-and-conquer phylogeny estimation"
+url = "https://doi.org/10.1186/s13015-021-00189-2"
+kind = "method"
+root = "Yu2021"
+status = "todo"
+
+[[paper]]
 id = "morel2023"
 family = 7
-order = 34
+order = 42
 authors = "Morel, Williams, Stamatakis"
 year = "2023"
 title = "Asteroid: a new algorithm to infer species trees from gene trees under high proportions of missing data"
@@ -3500,7 +3703,7 @@ status = "todo"
 [[paper]]
 id = "jansson2023"
 family = 7
-order = 35
+order = 43
 authors = "Jansson, Mampentzidis, Sandhya"
 year = "2023"
 title = "Building a small and informative phylogenetic supertree"
@@ -3512,7 +3715,7 @@ status = "todo"
 [[paper]]
 id = "redelings2023"
 family = 7
-order = 36
+order = 44
 authors = "Redelings, Holder"
 year = "2024"
 title = "Speeding up iterative applications of the BUILD supertree algorithm"
@@ -3524,7 +3727,7 @@ status = "todo"
 [[paper]]
 id = "mcarthur2024"
 family = 7
-order = 37
+order = 45
 authors = "McArthur et al."
 year = "2024"
 title = "Spectral cluster supertree: fast and statistically robust merging of rooted phylogenetic trees"
@@ -3536,7 +3739,7 @@ status = "todo"
 [[paper]]
 id = "karcher2024"
 family = 7
-order = 38
+order = 46
 authors = "Karcher, Zhang, Matsen"
 year = "2024"
 title = "Variational Supertrees for Bayesian Phylogenetics"
