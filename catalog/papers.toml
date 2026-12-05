@@ -16,10 +16,11 @@
 #   order       its place in the family, by year
 #   short       the method's name, when it has one
 #   kind        "theory" (an identifiability, consistency or characterization theorem),
-#               "theory+algorithm", "theory+method", "method", "evaluation" (a study of methods on
-#               data, with definitions or claims worth formalizing), "method+evaluation",
-#               "theory+evaluation", or "survey" (a synthesis of a field or a problem: its results,
-#               methods and open questions)
+#               "theory+algorithm", "theory+method", "method", "empirical" (a study of methods on
+#               data, with definitions or claims worth formalizing), "method+empirical",
+#               "theory+empirical", "survey" (a synthesis of a field or a problem: its results,
+#               methods and open questions), or "thesis" (a doctoral or master's thesis whose
+#               results are in no paper of the catalogs)
 #   root        the Lean package, the root of its code and, by default, the paper's name: the
 #               method's name, otherwise first author and year (lean4-phylogenetics'
 #               docs/CONVENTIONS.md, Section 2)
@@ -133,7 +134,7 @@ authors = "Chou et al."
 year = "2015"
 title = "A comparative study of SVDquartets and other coalescent-based species tree estimation methods"
 url = "https://doi.org/10.1186/1471-2164-16-s10-s2"
-kind = "evaluation"
+kind = "empirical"
 root = "Chou2015"
 status = "todo"
 
@@ -817,7 +818,7 @@ authors = "Mirarab, Bayzid, Warnow"
 year = "2016"
 title = "Evaluating Summary Methods for Multilocus Species Tree Estimation in the Presence of Incomplete Lineage Sorting"
 url = "https://doi.org/10.1093/sysbio/syu063"
-kind = "evaluation"
+kind = "empirical"
 root = "Mirarab2016"
 status = "todo"
 
@@ -2695,7 +2696,7 @@ authors = "Willson, Roddur, Warnow"
 year = "2021"
 title = "Comparing Methods for Species Tree Estimation with Gene Duplication and Loss"
 url = "https://doi.org/10.1007/978-3-030-74432-8_8"
-kind = "evaluation"
+kind = "empirical"
 root = "Willson2021"
 status = "todo"
 
@@ -3033,7 +3034,7 @@ authors = "Molloy, Warnow"
 year = "2018"
 title = "To Include or Not to Include: The Impact of Gene Filtering on Species Tree Estimation Methods"
 url = "https://doi.org/10.1093/sysbio/syx077"
-kind = "evaluation"
+kind = "empirical"
 root = "Molloy2018"
 status = "todo"
 
@@ -3338,7 +3339,7 @@ authors = "Roshan et al."
 year = "2004"
 title = "Performance of Supertree Methods on Various Data Set Decompositions"
 url = "https://doi.org/10.1007/978-1-4020-2330-9_15"
-kind = "evaluation"
+kind = "empirical"
 root = "Roshan2004"
 status = "todo"
 
@@ -3437,7 +3438,7 @@ authors = "Swenson et al."
 year = "2010"
 title = "A simulation study comparing supertree and combined analysis methods using SMIDGen"
 url = "https://doi.org/10.1186/1748-7188-5-8"
-kind = "evaluation"
+kind = "empirical"
 root = "Smidgen"
 status = "todo"
 
@@ -3449,7 +3450,7 @@ authors = "Swenson et al."
 year = "2011"
 title = "An experimental study of Quartets MaxCut and other supertree methods"
 url = "https://doi.org/10.1186/1748-7188-6-7"
-kind = "evaluation"
+kind = "empirical"
 root = "Swenson2011"
 status = "todo"
 
@@ -3461,7 +3462,7 @@ authors = "Yang, Warnow"
 year = "2011"
 title = "Fast and accurate methods for phylogenomic analyses"
 url = "https://doi.org/10.1186/1471-2105-12-s9-s4"
-kind = "evaluation"
+kind = "empirical"
 root = "Yang2011Phylogenomic"
 status = "todo"
 
@@ -3654,21 +3655,9 @@ root = "Siesta"
 status = "todo"
 
 [[paper]]
-id = "warnow2018"
-family = 7
-order = 35
-authors = "Warnow"
-year = "2018"
-title = "Supertree construction: opportunities and challenges"
-url = "https://arxiv.org/abs/1805.03530"
-kind = "survey"
-root = "Warnow2018"
-status = "todo"
-
-[[paper]]
 id = "njmerge"
 family = 7
-order = 36
+order = 35
 short = "NJMerge"
 authors = "Molloy, Warnow"
 year = "2019"
@@ -3681,7 +3670,7 @@ status = "todo"
 [[paper]]
 id = "treemerge"
 family = 7
-order = 37
+order = 36
 short = "TreeMerge"
 authors = "Molloy, Warnow"
 year = "2019"
@@ -3694,7 +3683,7 @@ status = "todo"
 [[paper]]
 id = "yu2020"
 family = 7
-order = 38
+order = 37
 authors = "Yu et al."
 year = "2020"
 title = "Advancing Divide-And-Conquer Phylogeny Estimation Using Robinson-Foulds Supertrees"
@@ -3706,7 +3695,7 @@ status = "todo"
 [[paper]]
 id = "smirnov2020"
 family = 7
-order = 39
+order = 38
 authors = "Smirnov, Warnow"
 year = "2020"
 title = "Unblended disjoint tree merging using GTM improves species tree estimation"
@@ -3718,7 +3707,7 @@ status = "todo"
 [[paper]]
 id = "dinh2021"
 family = 7
-order = 40
+order = 39
 authors = "Dinh, Ho"
 year = "2021"
 title = "Convergence of maximum likelihood supertree reconstruction"
@@ -3730,7 +3719,7 @@ status = "todo"
 [[paper]]
 id = "yu2021"
 family = 7
-order = 41
+order = 40
 authors = "Yu et al."
 year = "2021"
 title = "Using Robinson-Foulds supertrees in divide-and-conquer phylogeny estimation"
@@ -3742,7 +3731,7 @@ status = "todo"
 [[paper]]
 id = "morel2023"
 family = 7
-order = 42
+order = 41
 authors = "Morel, Williams, Stamatakis"
 year = "2023"
 title = "Asteroid: a new algorithm to infer species trees from gene trees under high proportions of missing data"
@@ -3754,7 +3743,7 @@ status = "todo"
 [[paper]]
 id = "jansson2023"
 family = 7
-order = 43
+order = 42
 authors = "Jansson, Mampentzidis, Sandhya"
 year = "2023"
 title = "Building a small and informative phylogenetic supertree"
@@ -3766,7 +3755,7 @@ status = "todo"
 [[paper]]
 id = "redelings2023"
 family = 7
-order = 44
+order = 43
 authors = "Redelings, Holder"
 year = "2024"
 title = "Speeding up iterative applications of the BUILD supertree algorithm"
@@ -3778,7 +3767,7 @@ status = "todo"
 [[paper]]
 id = "mcarthur2024"
 family = 7
-order = 45
+order = 44
 authors = "McArthur et al."
 year = "2024"
 title = "Spectral cluster supertree: fast and statistically robust merging of rooted phylogenetic trees"
@@ -3790,7 +3779,7 @@ status = "todo"
 [[paper]]
 id = "karcher2024"
 family = 7
-order = 46
+order = 45
 authors = "Karcher, Zhang, Matsen"
 year = "2024"
 title = "Variational Supertrees for Bayesian Phylogenetics"

@@ -33,8 +33,8 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 43 | 0 | 0 | 0 | 43 |
 | [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 96 | 0 | 0 | 1 | 95 |
 | [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 27 | 0 | 0 | 0 | 27 |
-| [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 46 | 0 | 0 | 0 | 46 |
-| **All** | **297** | **0** | **0** | **3** | **294** |
+| [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 45 | 0 | 0 | 0 | 45 |
+| **All** | **296** | **0** | **0** | **3** | **293** |
 
 <!-- END catalog:summary -->
 
@@ -359,7 +359,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Moon, Eulenstein (2017), [Synthesizing large-scale species trees using the strict consensus approach](https://doi.org/10.1142/s0219720017400029)
 - [ ] Jansson, Rajaby, Sung (2018), [Minimal Phylogenetic Supertrees and Local Consensus Trees](https://doi.org/10.3934/medsci.2018.2.181)
 - [ ] Vachaspati, Warnow (2018), [SIESTA: enhancing searches for optimal supertrees and species trees](https://doi.org/10.1186/s12864-018-4621-1)
-- [ ] Warnow (2018), [Supertree construction: opportunities and challenges](https://arxiv.org/abs/1805.03530)
 - [ ] Molloy, Warnow (2019), [Statistically Consistent Divide-and-Conquer Pipelines for Phylogeny Estimation Using NJMerge](https://doi.org/10.1186/s13015-019-0151-x)
 - [ ] Molloy, Warnow (2019), [TreeMerge: A New Method for Improving the Scalability of Species Tree Estimation Methods](https://doi.org/10.1093/bioinformatics/btz344)
 - [ ] Yu et al. (2020), [Advancing Divide-And-Conquer Phylogeny Estimation Using Robinson-Foulds Supertrees](https://doi.org/10.4230/LIPIcs.WABI.2020.15)
