@@ -105,8 +105,9 @@ title = "ASTRAL: Genome-Scale Coalescent-Based Species Tree Estimation"
 url = "https://doi.org/10.1093/bioinformatics/btu462"
 kind = "method"
 root = "Astral"
-status = "partial"
+status = "in-progress"
 starred = true
+builds_on = ["allman2011"]
 covered_by = [
   { repo = "lean4-phylogenetics", what = "the constrained dynamic program of Section 2 and the optimality part of Theorem 1: its output has the largest quartet score among the binary trees with the allowed bipartitions (Phylogenetics/Tree/AstralDP.lean)" },
 ]
