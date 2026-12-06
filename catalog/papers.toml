@@ -125,8 +125,8 @@ url = "https://doi.org/10.1093/bioinformatics/btv234"
 kind = "method"
 root = "AstralII"
 status = "formalized"
-commit = "6f09ac0b4dc9cec78026657cc86336b2af2d9d84"
-builds_on = ["astral"]
+commit = "10eca4625a4c4c28f84a8f6da6b554419e978312"
+builds_on = ["astral", "allman2011"]
 
 [[paper]]
 id = "chou2015"
