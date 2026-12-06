@@ -27,14 +27,14 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Quartet inference](#1-quartet-inference) | 30 | 1 | 1 | 1 | 27 |
+| [1. Quartet inference](#1-quartet-inference) | 30 | 1 | 3 | 1 | 25 |
 | [2. Other summary methods](#2-other-summary-methods) | 38 | 0 | 0 | 0 | 38 |
 | [3. Direct sequence-based inference](#3-direct-sequence-based-inference) | 17 | 0 | 0 | 0 | 17 |
 | [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 43 | 0 | 0 | 0 | 43 |
 | [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 96 | 0 | 0 | 1 | 95 |
 | [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 27 | 0 | 0 | 0 | 27 |
 | [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 45 | 0 | 0 | 0 | 45 |
-| **All** | **296** | **1** | **1** | **2** | **292** |
+| **All** | **296** | **1** | **3** | **2** | **290** |
 
 <!-- END catalog:summary -->
 
@@ -62,11 +62,11 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Mirarab, Warnow (2015), [ASTRAL-II: Coalescent-Based Species Tree Estimation with Many Hundreds of Taxa and Thousands of Genes](https://doi.org/10.1093/bioinformatics/btv234), in progress
 - [ ] Chou et al. (2015), [A comparative study of SVDquartets and other coalescent-based species tree estimation methods](https://doi.org/10.1186/1471-2164-16-s10-s2)
 - [ ] Sayyari, Mirarab (2016), [Anchoring Quartet-Based Phylogenetic Distances and Applications to Species Tree Reconstruction](https://doi.org/10.1186/s12864-016-3098-z)
-- [ ] ★ Zhang et al. (2018), [ASTRAL-III: Polynomial Time Species Tree Reconstruction from Partially Resolved Gene Trees](https://doi.org/10.1186/s12859-018-2129-y)
+- [ ] ★ Zhang et al. (2018), [ASTRAL-III: Polynomial Time Species Tree Reconstruction from Partially Resolved Gene Trees](https://doi.org/10.1186/s12859-018-2129-y), in progress
 - [ ] Davidson et al. (2018), [Efficient Quartet Representations of Trees and Applications to Supertree and Summary Methods](https://doi.org/10.1109/tcbb.2016.2638911)
 - [ ] ★ Shekhar, Roch, Mirarab (2018), [Species Tree Estimation Using ASTRAL: How Many Genes Are Enough?](https://doi.org/10.1109/TCBB.2017.2757930)
 - [ ] Yin, Zhang, Mirarab (2019), [ASTRAL-MP: Scaling ASTRAL to Very Large Datasets Using Randomization and Parallelization](https://doi.org/10.1093/bioinformatics/btz211)
-- [ ] Rabiee, Sayyari, Mirarab (2019), [Multi-Allele Species Reconstruction Using ASTRAL](https://doi.org/10.1016/j.ympev.2018.10.033)
+- [ ] Rabiee, Sayyari, Mirarab (2019), [Multi-Allele Species Reconstruction Using ASTRAL](https://doi.org/10.1016/j.ympev.2018.10.033), in progress
 - [ ] Rabiee, Mirarab (2020), [Forcing External Constraints on Tree Inference Using ASTRAL](https://doi.org/10.1186/s12864-020-6607-z)
 - [ ] Rhodes et al. (2021), [MSCquartets 1.0: Quartet Methods for Species Trees and Networks Under the Multispecies Coalescent Model in R](https://doi.org/10.1093/bioinformatics/btaa868)
 - [ ] Rhodes (2020), [Topological Metrizations of Trees, and New Quartet Methods of Tree Inference](https://doi.org/10.1109/TCBB.2019.2917204), partly covered by lean4-phylo-network

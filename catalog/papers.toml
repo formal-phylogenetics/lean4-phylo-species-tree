@@ -163,9 +163,9 @@ title = "ASTRAL-III: Polynomial Time Species Tree Reconstruction from Partially 
 url = "https://doi.org/10.1186/s12859-018-2129-y"
 kind = "method"
 root = "AstralIII"
-status = "todo"
+status = "in-progress"
 starred = true
-builds_on = ["astral-ii"]
+builds_on = ["astral", "astral-ii", "allman2011"]
 
 [[paper]]
 id = "davidson2018"
@@ -217,7 +217,7 @@ title = "Multi-Allele Species Reconstruction Using ASTRAL"
 url = "https://doi.org/10.1016/j.ympev.2018.10.033"
 kind = "method"
 root = "AstralMulti"
-status = "todo"
+status = "in-progress"
 builds_on = ["astral"]
 
 [[paper]]
