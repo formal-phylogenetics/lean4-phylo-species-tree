@@ -2579,7 +2579,7 @@ kind = "method"
 root = "AstralPro"
 status = "in-progress"
 starred = true
-builds_on = ["astral"]
+builds_on = ["astral", "astral-iii", "lafond2019"]
 
 [[paper]]
 id = "kamela2020"
