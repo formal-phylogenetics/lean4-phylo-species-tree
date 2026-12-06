@@ -163,7 +163,7 @@ title = "A Bound on Partitioning Clusters"
 url = "https://doi.org/10.37236/6797"
 kind = "theory"
 root = "Kane2017"
-status = "partial"
+status = "in-progress"
 covered_by = [
   { repo = "lean4-astral-iii", what = "Theorems 1 and 2, the bound |{(A₁, A₂, A) ∈ X³ : A = A₁ ⊎ A₂}| ≤ |X|^{3/p} and the convolution estimate on {0,1}ⁿ, with inequality (4) and the sharpness of the exponent (AstralIII/External/KaneTao2017/)" },
   { repo = "lean4-tob-qmc", what = "Theorem 1, the bound, and the elementary inequality of its proof (TobQmc/External/KaneTao2017/)" },
