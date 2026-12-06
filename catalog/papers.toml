@@ -154,9 +154,25 @@ root = "Distique"
 status = "todo"
 
 [[paper]]
-id = "astral-iii"
+id = "kane2017"
 family = 1
 order = 7
+authors = "Kane, Tao"
+year = "2017"
+title = "A Bound on Partitioning Clusters"
+url = "https://doi.org/10.37236/6797"
+kind = "theory"
+root = "Kane2017"
+status = "partial"
+covered_by = [
+  { repo = "lean4-astral-iii", what = "Theorems 1 and 2, the bound |{(A₁, A₂, A) ∈ X³ : A = A₁ ⊎ A₂}| ≤ |X|^{3/p} and the convolution estimate on {0,1}ⁿ, with inequality (4) and the sharpness of the exponent (AstralIII/External/KaneTao2017/)" },
+  { repo = "lean4-tob-qmc", what = "Theorem 1, the bound, and the elementary inequality of its proof (TobQmc/External/KaneTao2017/)" },
+]
+
+[[paper]]
+id = "astral-iii"
+family = 1
+order = 8
 short = "ASTRAL-III"
 authors = "Zhang et al."
 year = "2018"
@@ -167,12 +183,12 @@ root = "AstralIII"
 status = "formalized"
 starred = true
 commit = "64b5db1545fe9bb508dac85e3374bb55623073c3"
-builds_on = ["astral", "astral-ii", "allman2011"]
+builds_on = ["astral", "astral-ii", "allman2011", "kane2017"]
 
 [[paper]]
 id = "davidson2018"
 family = 1
-order = 8
+order = 9
 authors = "Davidson et al."
 year = "2018"
 title = "Efficient Quartet Representations of Trees and Applications to Supertree and Summary Methods"
@@ -184,7 +200,7 @@ status = "todo"
 [[paper]]
 id = "shekhar2018"
 family = 1
-order = 9
+order = 10
 authors = "Shekhar, Roch, Mirarab"
 year = "2018"
 title = "Species Tree Estimation Using ASTRAL: How Many Genes Are Enough?"
@@ -197,7 +213,7 @@ starred = true
 [[paper]]
 id = "astral-mp"
 family = 1
-order = 10
+order = 11
 short = "ASTRAL-MP"
 authors = "Yin, Zhang, Mirarab"
 year = "2019"
@@ -211,7 +227,7 @@ builds_on = ["astral-iii"]
 [[paper]]
 id = "astral-multi"
 family = 1
-order = 11
+order = 12
 short = "ASTRAL-multi"
 authors = "Rabiee, Sayyari, Mirarab"
 year = "2019"
@@ -226,7 +242,7 @@ builds_on = ["astral", "allman2011", "sayyari2016"]
 [[paper]]
 id = "rabiee2020"
 family = 1
-order = 12
+order = 13
 authors = "Rabiee, Mirarab"
 year = "2020"
 title = "Forcing External Constraints on Tree Inference Using ASTRAL"
@@ -239,7 +255,7 @@ builds_on = ["astral"]
 [[paper]]
 id = "mscquartets"
 family = 1
-order = 13
+order = 14
 short = "MSCquartets"
 authors = "Rhodes et al."
 year = "2021"
@@ -252,7 +268,7 @@ status = "todo"
 [[paper]]
 id = "rhodes2020"
 family = 1
-order = 14
+order = 15
 authors = "Rhodes"
 year = "2020"
 title = "Topological Metrizations of Trees, and New Quartet Methods of Tree Inference"
@@ -267,7 +283,7 @@ covered_by = [
 [[paper]]
 id = "fastral"
 family = 1
-order = 15
+order = 16
 short = "FASTRAL"
 authors = "Dibaeinia, Tabe-Bordbar, Warnow"
 year = "2021"
@@ -280,7 +296,7 @@ status = "todo"
 [[paper]]
 id = "wqfm"
 family = 1
-order = 16
+order = 17
 short = "wQFM"
 authors = "Mahbub et al."
 year = "2021"
@@ -294,7 +310,7 @@ builds_on = ["qfm"]
 [[paper]]
 id = "liu2022"
 family = 1
-order = 17
+order = 18
 authors = "Liu, Warnow"
 year = "2022"
 title = "Scalable Species Tree Inference with External Constraints"
@@ -306,7 +322,7 @@ status = "todo"
 [[paper]]
 id = "chan2022"
 family = 1
-order = 18
+order = 19
 authors = "Chan, Li, Scornavacca"
 year = "2022"
 title = "The Large-Sample Asymptotic Behaviour of Quartet-Based Summary Methods for Species Tree Inference"
@@ -318,7 +334,7 @@ status = "todo"
 [[paper]]
 id = "wastral"
 family = 1
-order = 19
+order = 20
 short = "wASTRAL"
 authors = "Zhang, Mirarab"
 year = "2022"
@@ -333,7 +349,7 @@ builds_on = ["allman2011", "astral"]
 [[paper]]
 id = "tree-qmc"
 family = 1
-order = 20
+order = 21
 short = "TREE-QMC"
 authors = "Han, Molloy"
 year = "2023"
@@ -348,7 +364,7 @@ builds_on = ["qmc"]
 [[paper]]
 id = "qt-weaver"
 family = 1
-order = 21
+order = 22
 short = "QT-WEAVER"
 authors = "Hasan, Sohaib, Bayzid"
 year = "2026"
@@ -361,7 +377,7 @@ status = "todo"
 [[paper]]
 id = "wqfm-tree"
 family = 1
-order = 22
+order = 23
 short = "wQFM-TREE"
 authors = "Rafi et al."
 year = "2025"
@@ -374,7 +390,7 @@ status = "todo"
 [[paper]]
 id = "aster"
 family = 1
-order = 23
+order = 24
 short = "ASTER"
 authors = "Zhang, Nielsen, Mirarab"
 year = "2025"
@@ -389,7 +405,7 @@ builds_on = ["astral", "allman2011", "solislemus2016", "caster"]
 [[paper]]
 id = "weighted-tree-qmc"
 family = 1
-order = 24
+order = 25
 short = "weighted TREE-QMC"
 authors = "Han, Molloy"
 year = "2025"
@@ -403,7 +419,7 @@ builds_on = ["tree-qmc"]
 [[paper]]
 id = "hasan2025"
 family = 1
-order = 25
+order = 26
 authors = "Bin Hasan et al."
 year = "2025"
 title = "Leveraging Weighted Quartet Distributions for Enhanced Species Tree Inference from Genome-Wide Data"
@@ -415,7 +431,7 @@ status = "todo"
 [[paper]]
 id = "pickme"
 family = 1
-order = 26
+order = 27
 short = "PickMe"
 authors = "Rusinko et al."
 year = "2025"
@@ -428,7 +444,7 @@ status = "todo"
 [[paper]]
 id = "astral-x"
 family = 1
-order = 27
+order = 28
 short = "ASTRAL-X"
 authors = "Saha, Bayzid"
 year = "2026"
@@ -441,7 +457,7 @@ status = "todo"
 [[paper]]
 id = "qraft"
 family = 1
-order = 28
+order = 29
 short = "QRAFT"
 authors = "Rahman, Saha, Bayzid"
 year = "2026"
@@ -454,7 +470,7 @@ status = "todo"
 [[paper]]
 id = "quanta"
 family = 1
-order = 29
+order = 30
 short = "QUANTA"
 authors = "Mondal, Bayzid"
 year = "2026"
@@ -467,7 +483,7 @@ status = "todo"
 [[paper]]
 id = "steq"
 family = 1
-order = 30
+order = 31
 short = "STEQ"
 authors = "Saha et al."
 year = "2026"
