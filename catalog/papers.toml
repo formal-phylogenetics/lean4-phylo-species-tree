@@ -324,7 +324,7 @@ url = "https://doi.org/10.1093/molbev/msac215"
 kind = "method"
 root = "Wastral"
 status = "in-progress"
-builds_on = ["allman2011"]
+builds_on = ["allman2011", "astral"]
 
 [[paper]]
 id = "tree-qmc"
