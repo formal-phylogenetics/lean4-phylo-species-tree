@@ -164,7 +164,7 @@ url = "https://doi.org/10.37236/6797"
 kind = "theory"
 root = "Kane2017"
 status = "formalized"
-commit = "b5f72f7939e661a7414a98b800487a59244474d1"
+commit = "8f60e69082d39537fbf164f98dae9b15db8ccf13"
 
 [[paper]]
 id = "astral-iii"
