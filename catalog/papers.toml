@@ -124,7 +124,8 @@ title = "ASTRAL-II: Coalescent-Based Species Tree Estimation with Many Hundreds 
 url = "https://doi.org/10.1093/bioinformatics/btv234"
 kind = "method"
 root = "AstralII"
-status = "in-progress"
+status = "formalized"
+commit = "6f09ac0b4dc9cec78026657cc86336b2af2d9d84"
 builds_on = ["astral"]
 
 [[paper]]
