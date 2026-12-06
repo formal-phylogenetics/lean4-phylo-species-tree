@@ -1165,6 +1165,7 @@ url = "https://doi.org/10.1126/science.adk9688"
 kind = "method"
 root = "Caster"
 status = "in-progress"
+builds_on = ["wastral", "astral"]
 
 [[paper]]
 id = "kubatko2025"
