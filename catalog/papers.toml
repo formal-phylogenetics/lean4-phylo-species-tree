@@ -218,7 +218,7 @@ url = "https://doi.org/10.1016/j.ympev.2018.10.033"
 kind = "method"
 root = "AstralMulti"
 status = "in-progress"
-builds_on = ["astral"]
+builds_on = ["astral", "allman2011", "sayyari2016"]
 
 [[paper]]
 id = "rabiee2020"
