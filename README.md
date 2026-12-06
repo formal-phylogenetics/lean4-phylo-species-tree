@@ -29,12 +29,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Quartet inference](#1-quartet-inference) | 30 | 4 | 2 | 1 | 23 |
 | [2. Other summary methods](#2-other-summary-methods) | 38 | 0 | 0 | 1 | 37 |
-| [3. Direct sequence-based inference](#3-direct-sequence-based-inference) | 17 | 0 | 0 | 0 | 17 |
+| [3. Direct sequence-based inference](#3-direct-sequence-based-inference) | 17 | 0 | 1 | 0 | 16 |
 | [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 43 | 0 | 0 | 0 | 43 |
 | [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 96 | 0 | 2 | 1 | 93 |
 | [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 27 | 0 | 0 | 1 | 26 |
 | [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 45 | 0 | 0 | 0 | 45 |
-| **All** | **296** | **4** | **4** | **4** | **284** |
+| **All** | **296** | **4** | **5** | **4** | **283** |
 
 <!-- END catalog:summary -->
 
@@ -144,7 +144,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Richards, Kubatko (2021), [Bayesian-Weighted Triplet and Quartet Methods for Species Tree Inference](https://doi.org/10.1007/s11538-021-00918-z)
 - [ ] Wascher, Kubatko (2021), [Consistency of SVDQuartets and Maximum Likelihood for Coalescent-Based Species Tree Estimation](https://doi.org/10.1093/sysbio/syaa039)
 - [ ] Richards (2022), [SVDquintets: a New Tool for Species Tree Inference](https://doi.org/10.1101/2022.06.01.494348)
-- [ ] Zhang, Nielsen, Mirarab (2025), [CASTER: Direct Species Tree Inference from Whole-Genome Alignments](https://doi.org/10.1126/science.adk9688)
+- [ ] Zhang, Nielsen, Mirarab (2025), [CASTER: Direct Species Tree Inference from Whole-Genome Alignments](https://doi.org/10.1126/science.adk9688), in progress
 - [ ] Kubatko et al. (2025), [The Promise of Composite Likelihood for Species-Level Phylogenomic Inference](https://doi.org/10.1093/evolinnean/kzaf008)
 - [ ] Zhang, Nielsen (2026), [WASTER: Practical De Novo Phylogenomics from Low-Coverage Short Reads](https://doi.org/10.1093/molbev/msag073)
 

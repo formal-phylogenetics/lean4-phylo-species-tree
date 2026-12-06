@@ -1147,7 +1147,7 @@ title = "CASTER: Direct Species Tree Inference from Whole-Genome Alignments"
 url = "https://doi.org/10.1126/science.adk9688"
 kind = "method"
 root = "Caster"
-status = "todo"
+status = "in-progress"
 
 [[paper]]
 id = "kubatko2025"
