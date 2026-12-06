@@ -320,11 +320,12 @@ order = 19
 short = "wASTRAL"
 authors = "Zhang, Mirarab"
 year = "2022"
-title = "Weighting by Gene Tree Uncertainty Improves Accuracy of Quartet-Based Species Trees"
+title = "Weighting by Gene Tree Uncertainty Improves Accuracy of Quartet-based Species Trees"
 url = "https://doi.org/10.1093/molbev/msac215"
 kind = "method"
 root = "Wastral"
-status = "in-progress"
+status = "formalized"
+commit = "f92a58984c90fd3cf8950040ad9f81f0c7a8e54c"
 builds_on = ["allman2011", "astral"]
 
 [[paper]]
