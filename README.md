@@ -27,14 +27,14 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Quartet inference](#1-quartet-inference) | 30 | 3 | 3 | 1 | 23 |
-| [2. Other summary methods](#2-other-summary-methods) | 38 | 0 | 0 | 0 | 38 |
+| [1. Quartet inference](#1-quartet-inference) | 30 | 4 | 2 | 1 | 23 |
+| [2. Other summary methods](#2-other-summary-methods) | 38 | 0 | 0 | 1 | 37 |
 | [3. Direct sequence-based inference](#3-direct-sequence-based-inference) | 17 | 0 | 0 | 0 | 17 |
 | [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 43 | 0 | 0 | 0 | 43 |
 | [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 96 | 0 | 2 | 1 | 93 |
-| [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 27 | 0 | 0 | 0 | 27 |
+| [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 27 | 0 | 0 | 1 | 26 |
 | [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 45 | 0 | 0 | 0 | 45 |
-| **All** | **296** | **3** | **5** | **2** | **286** |
+| **All** | **296** | **4** | **4** | **4** | **284** |
 
 <!-- END catalog:summary -->
 
@@ -66,7 +66,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Davidson et al. (2018), [Efficient Quartet Representations of Trees and Applications to Supertree and Summary Methods](https://doi.org/10.1109/tcbb.2016.2638911)
 - [ ] ★ Shekhar, Roch, Mirarab (2018), [Species Tree Estimation Using ASTRAL: How Many Genes Are Enough?](https://doi.org/10.1109/TCBB.2017.2757930)
 - [ ] Yin, Zhang, Mirarab (2019), [ASTRAL-MP: Scaling ASTRAL to Very Large Datasets Using Randomization and Parallelization](https://doi.org/10.1093/bioinformatics/btz211)
-- [ ] Rabiee, Sayyari, Mirarab (2019), [Multi-Allele Species Reconstruction Using ASTRAL](https://doi.org/10.1016/j.ympev.2018.10.033), in progress
+- [x] Rabiee, Sayyari, Mirarab (2019), [Multi-Allele Species Reconstruction Using ASTRAL](https://doi.org/10.1016/j.ympev.2018.10.033): [lean4-astral-multi](https://github.com/formal-phylogenetics/lean4-astral-multi)
 - [ ] Rabiee, Mirarab (2020), [Forcing External Constraints on Tree Inference Using ASTRAL](https://doi.org/10.1186/s12864-020-6607-z)
 - [ ] Rhodes et al. (2021), [MSCquartets 1.0: Quartet Methods for Species Trees and Networks Under the Multispecies Coalescent Model in R](https://doi.org/10.1093/bioinformatics/btaa868)
 - [ ] Rhodes (2020), [Topological Metrizations of Trees, and New Quartet Methods of Tree Inference](https://doi.org/10.1109/TCBB.2019.2917204), partly covered by lean4-phylo-network
@@ -99,7 +99,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Mossel, Roch (2010), [Incomplete Lineage Sorting: Consistent Phylogeny Estimation from Multiple Loci](https://doi.org/10.1109/TCBB.2008.66)
 - [ ] Yu, Warnow, Nakhleh (2011), [Algorithms for MDC-Based Multi-Locus Phylogeny Inference: Beyond Rooted Binary Gene Trees on Single Alleles](https://doi.org/10.1089/cmb.2011.0174)
 - [ ] Than, Rosenberg (2011), [Consistency Properties of Species Tree Inference by Minimizing Deep Coalescences](https://doi.org/10.1089/cmb.2010.0102)
-- [ ] Allman, Degnan, Rhodes (2011), [Determining Species Tree Topologies from Clade Probabilities Under the Coalescent](https://doi.org/10.1016/j.jtbi.2011.08.006)
+- [ ] Allman, Degnan, Rhodes (2011), [Determining Species Tree Topologies from Clade Probabilities Under the Coalescent](https://doi.org/10.1016/j.jtbi.2011.08.006), partly covered by lean4-astral-multi
 - [ ] Liu, Yu (2011), [Estimating Species Trees from Unrooted Gene Trees](https://doi.org/10.1093/sysbio/syr027)
 - [ ] Zhang (2011), [From Gene Trees to Species Trees II: Species Tree Inference by Minimizing Deep Coalescence Events](https://doi.org/10.1109/tcbb.2011.83)
 - [ ] Lin, Burleigh, Eulenstein (2012), [Consensus properties for the deep coalescence problem and their application for scalable tree search](https://doi.org/10.1186/1471-2105-13-s10-s12)
@@ -299,7 +299,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Joly, Bruneau (2009), [Measuring Branch Support in Species Trees Obtained by Gene Tree Parsimony](https://doi.org/10.1093/sysbio/syp013)
 - [ ] O'Meara (2010), [New Heuristic Methods for Joint Species Delimitation and Species Tree Inference](https://doi.org/10.1093/sysbio/syp077)
 - [ ] Arenas, Posada (2014), [Simulation of Genome-Wide Evolution under Heterogeneous Substitution Models and Complex Multispecies Coalescent Histories](https://doi.org/10.1093/molbev/msu078)
-- [ ] Sayyari, Mirarab (2016), [Fast Coalescent-Based Computation of Local Branch Support from Quartet Frequencies](https://doi.org/10.1093/molbev/msw079)
+- [ ] Sayyari, Mirarab (2016), [Fast Coalescent-Based Computation of Local Branch Support from Quartet Frequencies](https://doi.org/10.1093/molbev/msw079), partly covered by lean4-astral-multi
 - [ ] Gaither, Kubatko (2016), [Hypothesis tests for phylogenetic quartets, with applications to coalescent-based species tree inference](https://doi.org/10.1016/j.jtbi.2016.08.013)
 - [ ] Allman, Kubatko, Rhodes (2017), [Split Scores: A Tool to Quantify Phylogenetic Signal in Genome-Scale Data](https://doi.org/10.1093/sysbio/syw103)
 - [ ] Tian, Kubatko (2017), [Rooting phylogenetic trees under the coalescent model using site pattern probabilities](https://doi.org/10.1186/s12862-017-1108-7)
