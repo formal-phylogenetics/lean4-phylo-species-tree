@@ -236,7 +236,7 @@ url = "https://doi.org/10.1016/j.ympev.2018.10.033"
 kind = "method"
 root = "AstralMulti"
 status = "formalized"
-commit = "48a5b2d7836ee0102d18fc9078f501c763901f2b"
+commit = "974b82e688f857b5846ec261ddc2ede6ab6cb77c"
 builds_on = ["astral", "allman2011", "sayyari2016"]
 
 [[paper]]
@@ -400,7 +400,7 @@ kind = "method"
 root = "Aster"
 status = "in-progress"
 uses = ["lean4-phylo-network"]
-builds_on = ["astral", "allman2011", "solislemus2016", "caster"]
+builds_on = ["astral", "allman2011", "solislemus2016", "caster", "wastral", "astral-ii", "astral-iii", "astral-pro", "astral-multi"]
 
 [[paper]]
 id = "weighted-tree-qmc"
@@ -1166,6 +1166,9 @@ kind = "method"
 root = "Caster"
 status = "in-progress"
 builds_on = ["wastral", "astral"]
+covered_by = [
+  { repo = "lean4-aster", what = "the F84, JC69 and LM models and their inclusions; on one gene tree, the expected site weights under F84 and JC69 (the weights of ASTER's implementation) and the expected pair weights under the LM models; a counterexample to the F84 weights as printed in Fig. 1D and the supplementary table (Aster/External/Zhang2025/)" },
+]
 
 [[paper]]
 id = "kubatko2025"
