@@ -31,10 +31,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [2. Other summary methods](#2-other-summary-methods) | 38 | 0 | 0 | 0 | 38 |
 | [3. Direct sequence-based inference](#3-direct-sequence-based-inference) | 17 | 0 | 0 | 0 | 17 |
 | [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 43 | 0 | 0 | 0 | 43 |
-| [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 96 | 0 | 0 | 1 | 95 |
+| [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 96 | 0 | 1 | 1 | 94 |
 | [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 27 | 0 | 0 | 0 | 27 |
 | [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 45 | 0 | 0 | 0 | 45 |
-| **All** | **296** | **1** | **3** | **2** | **290** |
+| **All** | **296** | **1** | **4** | **2** | **289** |
 
 <!-- END catalog:summary -->
 
@@ -266,7 +266,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Hasić, Tannier (2019), [Gene tree reconciliation including transfers with replacement is NP-hard and FPT](https://doi.org/10.1007/s10878-019-00396-z)
 - [ ] Hasić, Tannier (2019), [Gene tree species tree reconciliation with gene conversion](https://doi.org/10.1007/s00285-019-01331-w)
 - [ ] ★ Emms, Kelly (2019), [OrthoFinder: phylogenetic orthology inference for comparative genomics](https://doi.org/10.1186/s13059-019-1832-y)
-- [ ] ★ Zhang et al. (2020), [ASTRAL-Pro: Quartet-Based Species-Tree Inference Despite Paralogy](https://doi.org/10.1093/molbev/msaa139)
+- [ ] ★ Zhang et al. (2020), [ASTRAL-Pro: Quartet-Based Species-Tree Inference Despite Paralogy](https://doi.org/10.1093/molbev/msaa139), in progress
 - [ ] Kuitche Kamela et al. (2020), [Choosing representative proteins based on splicing structure similarity improves the accuracy of gene tree reconstruction](https://doi.org/10.1101/2020.04.09.034785)
 - [ ] Molloy, Warnow (2020), [FastMulRFS: Fast and Accurate Species Tree Estimation Under Generic Gene Duplication and Loss Models](https://doi.org/10.1093/bioinformatics/btaa444)
 - [ ] Kordi, Kundu, Bansal (2020), [On Inferring Additive and Replacing Horizontal Gene Transfers Through Phylogenetic Reconciliation](https://doi.org/10.1101/2020.03.27.010785)

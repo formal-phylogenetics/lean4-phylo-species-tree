@@ -2573,7 +2573,7 @@ title = "ASTRAL-Pro: Quartet-Based Species-Tree Inference Despite Paralogy"
 url = "https://doi.org/10.1093/molbev/msaa139"
 kind = "method"
 root = "AstralPro"
-status = "todo"
+status = "in-progress"
 starred = true
 builds_on = ["astral"]
 
