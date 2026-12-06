@@ -27,14 +27,14 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Quartet inference](#1-quartet-inference) | 30 | 3 | 2 | 1 | 24 |
+| [1. Quartet inference](#1-quartet-inference) | 30 | 4 | 2 | 1 | 23 |
 | [2. Other summary methods](#2-other-summary-methods) | 38 | 0 | 0 | 1 | 37 |
 | [3. Direct sequence-based inference](#3-direct-sequence-based-inference) | 17 | 0 | 0 | 0 | 17 |
 | [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 43 | 0 | 0 | 0 | 43 |
 | [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 96 | 0 | 1 | 1 | 94 |
 | [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 27 | 0 | 0 | 1 | 26 |
 | [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 45 | 0 | 0 | 0 | 45 |
-| **All** | **296** | **3** | **3** | **4** | **286** |
+| **All** | **296** | **4** | **3** | **4** | **285** |
 
 <!-- END catalog:summary -->
 
@@ -74,7 +74,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Mahbub et al. (2021), [wQFM: Highly Accurate Genome-Scale Species Tree Estimation from Weighted Quartets](https://doi.org/10.1093/bioinformatics/btab428)
 - [ ] Liu, Warnow (2022), [Scalable Species Tree Inference with External Constraints](https://doi.org/10.1089/cmb.2021.0543)
 - [ ] Chan, Li, Scornavacca (2022), [The Large-Sample Asymptotic Behaviour of Quartet-Based Summary Methods for Species Tree Inference](https://doi.org/10.1007/s00285-022-01786-4)
-- [ ] Zhang, Mirarab (2022), [Weighting by Gene Tree Uncertainty Improves Accuracy of Quartet-Based Species Trees](https://doi.org/10.1093/molbev/msac215)
+- [x] Zhang, Mirarab (2022), [Weighting by Gene Tree Uncertainty Improves Accuracy of Quartet-based Species Trees](https://doi.org/10.1093/molbev/msac215): [lean4-wastral](https://github.com/formal-phylogenetics/lean4-wastral)
 - [ ] ★ Han, Molloy (2023), [Improving Quartet Graph Construction for Scalable and Accurate Species Tree Estimation from Gene Trees](https://doi.org/10.1101/gr.277629.122)
 - [ ] Hasan, Sohaib, Bayzid (2026), [QT-WEAVER: Correcting Quartet Distribution Improves Phylogenomic Analyses Despite Gene Tree Estimation Error](https://doi.org/10.1007/978-3-031-94928-9_11)
 - [ ] Rafi et al. (2025), [wQFM-TREE: highly accurate and scalable quartet-based species tree inference from gene trees](https://doi.org/10.1093/bioadv/vbaf053)
