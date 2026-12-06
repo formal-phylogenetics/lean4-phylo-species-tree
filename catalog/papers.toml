@@ -379,7 +379,8 @@ url = "https://doi.org/10.1093/molbev/msaf172"
 kind = "method"
 root = "Aster"
 status = "in-progress"
-builds_on = ["astral", "allman2011"]
+uses = ["lean4-phylo-network"]
+builds_on = ["astral", "allman2011", "solislemus2016", "caster"]
 
 [[paper]]
 id = "weighted-tree-qmc"
