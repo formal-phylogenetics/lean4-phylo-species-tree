@@ -27,14 +27,14 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Quartet inference](#1-quartet-inference) | 30 | 1 | 3 | 1 | 25 |
+| [1. Quartet inference](#1-quartet-inference) | 30 | 1 | 4 | 1 | 24 |
 | [2. Other summary methods](#2-other-summary-methods) | 38 | 0 | 0 | 0 | 38 |
 | [3. Direct sequence-based inference](#3-direct-sequence-based-inference) | 17 | 0 | 0 | 0 | 17 |
 | [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 43 | 0 | 0 | 0 | 43 |
 | [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 96 | 0 | 1 | 1 | 94 |
 | [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 27 | 0 | 0 | 0 | 27 |
 | [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 45 | 0 | 0 | 0 | 45 |
-| **All** | **296** | **1** | **4** | **2** | **289** |
+| **All** | **296** | **1** | **5** | **2** | **288** |
 
 <!-- END catalog:summary -->
 
@@ -78,7 +78,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Han, Molloy (2023), [Improving Quartet Graph Construction for Scalable and Accurate Species Tree Estimation from Gene Trees](https://doi.org/10.1101/gr.277629.122)
 - [ ] Hasan, Sohaib, Bayzid (2026), [QT-WEAVER: Correcting Quartet Distribution Improves Phylogenomic Analyses Despite Gene Tree Estimation Error](https://doi.org/10.1007/978-3-031-94928-9_11)
 - [ ] Rafi et al. (2025), [wQFM-TREE: highly accurate and scalable quartet-based species tree inference from gene trees](https://doi.org/10.1093/bioadv/vbaf053)
-- [ ] Zhang, Nielsen, Mirarab (2025), [ASTER: A Package for Large-Scale Phylogenomic Reconstructions](https://doi.org/10.1093/molbev/msaf172)
+- [ ] Zhang, Nielsen, Mirarab (2025), [ASTER: A Package for Large-Scale Phylogenomic Reconstructions](https://doi.org/10.1093/molbev/msaf172), in progress
 - [ ] Han, Molloy (2025), [Improved Robustness to Gene Tree Incompleteness, Estimation Errors, and Systematic Homology Errors with Weighted TREE-QMC](https://doi.org/10.1093/sysbio/syaf009)
 - [ ] Bin Hasan et al. (2025), [Leveraging Weighted Quartet Distributions for Enhanced Species Tree Inference from Genome-Wide Data](https://doi.org/10.1093/gbe/evaf159)
 - [ ] Rusinko et al. (2025), [PickMe: Sample Selection for Species Tree Reconstruction using Coalescent Weighted Quartets](https://doi.org/10.1093/sysbio/syaf017)

@@ -377,7 +377,8 @@ title = "ASTER: A Package for Large-Scale Phylogenomic Reconstructions"
 url = "https://doi.org/10.1093/molbev/msaf172"
 kind = "method"
 root = "Aster"
-status = "todo"
+status = "in-progress"
+builds_on = ["astral", "allman2011"]
 
 [[paper]]
 id = "weighted-tree-qmc"
