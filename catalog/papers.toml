@@ -217,7 +217,8 @@ title = "Multi-Allele Species Reconstruction Using ASTRAL"
 url = "https://doi.org/10.1016/j.ympev.2018.10.033"
 kind = "method"
 root = "AstralMulti"
-status = "in-progress"
+status = "formalized"
+commit = "48a5b2d7836ee0102d18fc9078f501c763901f2b"
 builds_on = ["astral", "allman2011", "sayyari2016"]
 
 [[paper]]
@@ -610,7 +611,10 @@ title = "Determining Species Tree Topologies from Clade Probabilities Under the 
 url = "https://doi.org/10.1016/j.jtbi.2011.08.006"
 kind = "theory"
 root = "Allman2011Clades"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-astral-multi", what = "the coalescent with several lineages per taxon is the coalescent with one lineage per leaf on the extended species tree, for any number of lineages, which Section 2 asserts (AstralMulti/External/Allman2011/Extend.lean)" },
+]
 
 [[paper]]
 id = "njst"
@@ -2952,7 +2956,10 @@ title = "Fast Coalescent-Based Computation of Local Branch Support from Quartet 
 url = "https://doi.org/10.1093/molbev/msw079"
 kind = "method"
 root = "Sayyari2016"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-astral-multi", what = "the maximum-likelihood length of a branch from the fraction z of its quartets that agree with the species tree, -ln((3/2)(1 - z)) when z ≥ 1/3 and 0 otherwise (AstralMulti/External/SayyariMirarab2016/BranchLength.lean)" },
+]
 
 [[paper]]
 id = "gaither2016"
