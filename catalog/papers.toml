@@ -323,7 +323,8 @@ title = "Weighting by Gene Tree Uncertainty Improves Accuracy of Quartet-Based S
 url = "https://doi.org/10.1093/molbev/msac215"
 kind = "method"
 root = "Wastral"
-status = "todo"
+status = "in-progress"
+builds_on = ["allman2011"]
 
 [[paper]]
 id = "tree-qmc"
