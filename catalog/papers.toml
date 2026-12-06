@@ -326,7 +326,7 @@ url = "https://doi.org/10.1093/molbev/msac215"
 kind = "method"
 root = "Wastral"
 status = "formalized"
-commit = "f92a58984c90fd3cf8950040ad9f81f0c7a8e54c"
+commit = "f3f51d358c25d9c38dd13174068099213f166707"
 builds_on = ["allman2011", "astral"]
 
 [[paper]]
