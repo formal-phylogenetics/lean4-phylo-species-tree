@@ -164,8 +164,9 @@ title = "ASTRAL-III: Polynomial Time Species Tree Reconstruction from Partially 
 url = "https://doi.org/10.1186/s12859-018-2129-y"
 kind = "method"
 root = "AstralIII"
-status = "in-progress"
+status = "formalized"
 starred = true
+commit = "64b5db1545fe9bb508dac85e3374bb55623073c3"
 builds_on = ["astral", "astral-ii", "allman2011"]
 
 [[paper]]
