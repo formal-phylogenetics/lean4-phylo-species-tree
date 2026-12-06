@@ -2715,7 +2715,7 @@ url = "https://doi.org/10.1093/bioinformatics/btac620"
 kind = "method"
 root = "AstralPro2"
 status = "in-progress"
-builds_on = ["astral-pro"]
+builds_on = ["astral-pro", "wastral"]
 
 [[paper]]
 id = "mai2022"
