@@ -31,10 +31,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [2. Other summary methods](#2-other-summary-methods) | 38 | 0 | 0 | 0 | 38 |
 | [3. Direct sequence-based inference](#3-direct-sequence-based-inference) | 17 | 0 | 0 | 0 | 17 |
 | [4. Full likelihood and Bayesian inference](#4-full-likelihood-and-bayesian-inference) | 43 | 0 | 0 | 0 | 43 |
-| [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 96 | 0 | 1 | 1 | 94 |
+| [5. Duplication, loss, transfer and paralogy](#5-duplication-loss-transfer-and-paralogy) | 96 | 0 | 2 | 1 | 93 |
 | [6. Rooting, branch lengths, support and general methods](#6-rooting-branch-lengths-support-and-general-methods) | 27 | 0 | 0 | 0 | 27 |
 | [7. Supertrees and tree merging](#7-supertrees-and-tree-merging) | 45 | 0 | 0 | 0 | 45 |
-| **All** | **296** | **1** | **5** | **2** | **288** |
+| **All** | **296** | **1** | **6** | **2** | **287** |
 
 <!-- END catalog:summary -->
 
@@ -277,7 +277,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Markin, Eulenstein (2021), [Quartet-Based Inference Is Statistically Consistent Under the Unified Duplication-Loss-Coalescence Model](https://doi.org/10.1093/bioinformatics/btab414)
 - [ ] Li et al. (2021), [The Multilocus Multispecies Coalescent: A Flexible New Model of Gene Family Evolution](https://doi.org/10.1093/sysbio/syaa084)
 - [ ] Willson, Roddur, Warnow (2021), [Comparing Methods for Species Tree Estimation with Gene Duplication and Loss](https://doi.org/10.1007/978-3-030-74432-8_8)
-- [ ] Zhang, Mirarab (2022), [ASTRAL-Pro 2: Ultrafast Species Tree Reconstruction from Multi-Copy Gene Family Trees](https://doi.org/10.1093/bioinformatics/btac620)
+- [ ] Zhang, Mirarab (2022), [ASTRAL-Pro 2: Ultrafast Species Tree Reconstruction from Multi-Copy Gene Family Trees](https://doi.org/10.1093/bioinformatics/btac620), in progress
 - [ ] Mai, Mirarab (2022), [Completing gene trees without species trees in sub-quadratic time](https://doi.org/10.1093/bioinformatics/btab875)
 - [ ] Willson et al. (2022), [DISCO: Species Tree Inference Using Multicopy Gene Family Tree Decomposition](https://doi.org/10.1093/sysbio/syab070)
 - [ ] Xiong et al. (2022), [Species Tree Estimation and the Impact of Gene Loss Following Whole-Genome Duplication](https://doi.org/10.1093/sysbio/syac040)

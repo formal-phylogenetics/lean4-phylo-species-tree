@@ -2713,7 +2713,7 @@ title = "ASTRAL-Pro 2: Ultrafast Species Tree Reconstruction from Multi-Copy Gen
 url = "https://doi.org/10.1093/bioinformatics/btac620"
 kind = "method"
 root = "AstralPro2"
-status = "todo"
+status = "in-progress"
 builds_on = ["astral-pro"]
 
 [[paper]]
