@@ -1157,11 +1157,12 @@ order = 15
 short = "CASTER"
 authors = "Zhang, Nielsen, Mirarab"
 year = "2025"
-title = "CASTER: Direct Species Tree Inference from Whole-Genome Alignments"
+title = "CASTER: Direct species tree inference from whole-genome alignments"
 url = "https://doi.org/10.1126/science.adk9688"
 kind = "method"
 root = "Caster"
-status = "in-progress"
+status = "formalized"
+commit = "6911189d039b746e16dbf28a315fe186d71cf9ef"
 builds_on = ["wastral", "astral"]
 covered_by = [
   { repo = "lean4-aster", what = "the F84, JC69 and LM models and their inclusions; on one gene tree, the expected site weights under F84 and JC69 (the weights of ASTER's implementation) and the expected pair weights under the LM models; a counterexample to the F84 weights as printed in Fig. 1D and the supplementary table (Aster/External/Zhang2025/)" },
