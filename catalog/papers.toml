@@ -350,13 +350,14 @@ order = 21
 short = "TREE-QMC"
 authors = "Han, Molloy"
 year = "2023"
-title = "Improving Quartet Graph Construction for Scalable and Accurate Species Tree Estimation from Gene Trees"
+title = "Improving quartet graph construction for scalable and accurate species tree estimation from gene trees"
 url = "https://doi.org/10.1101/gr.277629.122"
 kind = "method"
 root = "TreeQmc"
-status = "todo"
+status = "formalized"
+commit = "36aad5451803c03fa0d328f2622c79f2da6bdad2"
 starred = true
-builds_on = ["qmc"]
+builds_on = ["qmc", "wqmc"]
 
 [[paper]]
 id = "qt-weaver"
