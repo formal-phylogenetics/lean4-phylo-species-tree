@@ -108,7 +108,7 @@ root = "Astral"
 status = "formalized"
 starred = true
 commit = "7653289da44010a21c215befe2d715092b89b957"
-builds_on = ["allman2011", "lafond2019"]
+builds_on = ["allman2011", "lafond2019", "degnan2013"]
 covered_by = [
   { repo = "lean4-phylogenetics", what = "the constrained dynamic program of Section 2 and the optimality part of Theorem 1: its output has the largest quartet score among the binary trees with the allowed bipartitions (Phylogenetics/Tree/AstralDP.lean)" },
 ]
@@ -341,7 +341,7 @@ kind = "method"
 root = "Wastral"
 status = "formalized"
 commit = "d8d53f926d27df0494ca3233de0b6a8f44719bd0"
-builds_on = ["allman2011", "astral"]
+builds_on = ["allman2011", "astral", "degnan2013"]
 
 [[paper]]
 id = "tree-qmc"
