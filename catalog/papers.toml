@@ -395,7 +395,8 @@ title = "ASTER: A Package for Large-Scale Phylogenomic Reconstructions"
 url = "https://doi.org/10.1093/molbev/msaf172"
 kind = "method"
 root = "Aster"
-status = "in-progress"
+status = "formalized"
+commit = "3234893f5e9d9a65d4bdaf224efccbf3818c58eb"
 uses = ["lean4-phylo-network"]
 builds_on = ["astral", "allman2011", "solislemus2016", "caster", "wastral", "astral-ii", "astral-iii", "astral-pro", "astral-multi"]
 
