@@ -2743,7 +2743,7 @@ url = "https://doi.org/10.1093/bioinformatics/btac620"
 kind = "method"
 root = "AstralPro2"
 status = "formalized"
-commit = "1bae413db3d418717b7d58e590e191ae110f02ee"
+commit = "d0bf45855bf3d6a2b63ddc01feac30a0ef98fbb4"
 builds_on = ["astral-pro", "wastral"]
 
 [[paper]]
