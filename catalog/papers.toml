@@ -180,7 +180,7 @@ kind = "method"
 root = "AstralIII"
 status = "formalized"
 starred = true
-commit = "a01d5dc5432a90136c9fb70feb3ea62be1a51447"
+commit = "b59d821ca072f4f6a90497c02d399cd7c0b30f4f"
 builds_on = ["astral", "astral-ii", "allman2011", "kane2017"]
 
 [[paper]]
@@ -361,7 +361,7 @@ uses = ["lean4-phylo-qmc"]
 status = "formalized"
 commit = "80d31f2e34d95e0b5a494d04b456ccc571d62a93"
 starred = true
-builds_on = ["qmc", "wqmc"]
+builds_on = ["wqmc"]
 
 [[paper]]
 id = "qt-weaver"
@@ -401,7 +401,7 @@ url = "https://doi.org/10.1093/molbev/msaf172"
 kind = "method"
 root = "Aster"
 status = "formalized"
-commit = "9db7991bc82fe6c0f6856266e9a3fecfc5953858"
+commit = "b62b4079dd76b296b1c1897a01707c1191d147c1"
 uses = ["lean4-phylo-network", "lean4-phylo-astral"]
 builds_on = ["astral", "allman2011", "solislemus2016", "caster", "wastral", "astral-ii", "astral-iii", "astral-pro", "astral-multi"]
 
@@ -2611,8 +2611,8 @@ root = "AstralPro"
 uses = ["lean4-phylo-astral"]
 status = "formalized"
 starred = true
-commit = "12cbf2f1ac41e90ddb3d22775022aca09451e869"
-builds_on = ["astral", "astral-iii", "lafond2019"]
+commit = "e02196f37bfd1bc3d27b313bcad09d48e8a3d581"
+builds_on = ["astral", "astral-iii", "lafond2019", "kane2017"]
 
 [[paper]]
 id = "kamela2020"
@@ -2751,8 +2751,8 @@ kind = "method"
 root = "AstralPro2"
 uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "3e89944bf9f6ccd4cc4b6651f2514dc3473bed0a"
-builds_on = ["astral-pro", "wastral"]
+commit = "fe37fa876c5524ea88faedc1bdbe4773f375518c"
+builds_on = ["astral-pro"]
 
 [[paper]]
 id = "mai2022"
