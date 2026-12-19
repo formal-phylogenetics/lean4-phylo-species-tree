@@ -107,7 +107,7 @@ kind = "method"
 root = "Astral"
 status = "formalized"
 starred = true
-commit = "7653289da44010a21c215befe2d715092b89b957"
+commit = "d68d0b0231e9543312c152d9680689a1b6442fc6"
 builds_on = ["allman2011", "lafond2019", "degnan2013"]
 covered_by = [
   { repo = "lean4-phylogenetics", what = "the constrained dynamic program of Section 2 and the optimality part of Theorem 1: its output has the largest quartet score among the binary trees with the allowed bipartitions (Phylogenetics/Tree/AstralDP.lean)" },
@@ -125,7 +125,7 @@ url = "https://doi.org/10.1093/bioinformatics/btv234"
 kind = "method"
 root = "AstralII"
 status = "formalized"
-commit = "c7e6d53ff34e6a22b1683a703d579bbfc62c201d"
+commit = "614a4704ab4166b1e9354a87864225c6f8700995"
 builds_on = ["astral", "allman2011"]
 
 [[paper]]
@@ -164,7 +164,7 @@ url = "https://doi.org/10.37236/6797"
 kind = "theory"
 root = "Kane2017"
 status = "formalized"
-commit = "3e0f36bf70d4b982b37adacba763af76e852a83a"
+commit = "e7df745361cbf48852f05784b9bc1f6e2d3dc176"
 
 [[paper]]
 id = "astral-iii"
@@ -179,7 +179,7 @@ kind = "method"
 root = "AstralIII"
 status = "formalized"
 starred = true
-commit = "cefa8f41b742dfd7d35b169e4357e59739cc0a40"
+commit = "ff1b48679db83679cfa9cd3a42717c4ae5e28fe8"
 builds_on = ["astral", "astral-ii", "allman2011", "kane2017"]
 
 [[paper]]
@@ -233,7 +233,7 @@ url = "https://doi.org/10.1016/j.ympev.2018.10.033"
 kind = "method"
 root = "AstralMulti"
 status = "formalized"
-commit = "7fd14d37bb59023d692b831edaeb65763651cde2"
+commit = "5592e7e96bf4fcb76fd8d0dde15706dc98b76600"
 builds_on = ["astral", "allman2011", "sayyari2016"]
 
 [[paper]]
@@ -339,8 +339,9 @@ title = "Weighting by Gene Tree Uncertainty Improves Accuracy of Quartet-based S
 url = "https://doi.org/10.1093/molbev/msac215"
 kind = "method"
 root = "Wastral"
+uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "82b30f367cc800fb1da1eca1e2d9b3d14f51247b"
+commit = "7957ad726a065859244d70a59be3adb9ad24601c"
 builds_on = ["allman2011", "astral", "degnan2013"]
 
 [[paper]]
@@ -354,8 +355,9 @@ title = "Improving quartet graph construction for scalable and accurate species 
 url = "https://doi.org/10.1101/gr.277629.122"
 kind = "method"
 root = "TreeQmc"
+uses = ["lean4-phylo-qmc"]
 status = "formalized"
-commit = "058f582ce125e23c08c31680b0fed6a1dafed041"
+commit = "0d6bb3712529a1ef213cd1042fef2a9dbb067e71"
 starred = true
 builds_on = ["qmc", "wqmc"]
 
@@ -397,8 +399,8 @@ url = "https://doi.org/10.1093/molbev/msaf172"
 kind = "method"
 root = "Aster"
 status = "formalized"
-commit = "dabba5bc3c9905d37742ff664355b8df305adb5c"
-uses = ["lean4-phylo-network"]
+commit = "c1d131abec713277395bffcc867bb2a2e30e6fbd"
+uses = ["lean4-phylo-network", "lean4-phylo-astral"]
 builds_on = ["astral", "allman2011", "solislemus2016", "caster", "wastral", "astral-ii", "astral-iii", "astral-pro", "astral-multi"]
 
 [[paper]]
@@ -1163,8 +1165,9 @@ title = "CASTER: Direct species tree inference from whole-genome alignments"
 url = "https://doi.org/10.1126/science.adk9688"
 kind = "method"
 root = "Caster"
+uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "2bc10d8f8ad16f79e616a1634fc8d256a4698e2c"
+commit = "499dccd97bc86dab3606736d5550973613bd9310"
 builds_on = ["wastral", "astral"]
 covered_by = [
   { repo = "lean4-aster", what = "the F84, JC69 and LM models and their inclusions; on one gene tree, the expected site weights under F84 and JC69 (the weights of ASTER's implementation) and the expected pair weights under the LM models; a counterexample to the F84 weights as printed in Fig. 1D and the supplementary table (Aster/External/Zhang2025/)" },
@@ -2605,7 +2608,7 @@ kind = "method"
 root = "AstralPro"
 status = "formalized"
 starred = true
-commit = "182b47e94efb23f5fe5d567ec08704b6e2d64c49"
+commit = "8aa702be3ed46a7d1c379dc9f5a47c0a10c77318"
 builds_on = ["astral", "astral-iii", "lafond2019"]
 
 [[paper]]
@@ -2743,8 +2746,9 @@ title = "ASTRAL-Pro 2: Ultrafast Species Tree Reconstruction from Multi-Copy Gen
 url = "https://doi.org/10.1093/bioinformatics/btac620"
 kind = "method"
 root = "AstralPro2"
+uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "b17632af3340c9973fb42976a51e85ac6856bbd7"
+commit = "f9fd5c86d799fa71bddb4fab1dd96d2280e31ad1"
 builds_on = ["astral-pro", "wastral"]
 
 [[paper]]
@@ -2986,6 +2990,7 @@ root = "Sayyari2016"
 status = "partial"
 covered_by = [
   { repo = "lean4-astral-multi", what = "the maximum-likelihood length of a branch from the fraction z of its quartets that agree with the species tree, -ln((3/2)(1 - z)) when z ≥ 1/3 and 0 otherwise (AstralMulti/External/SayyariMirarab2016/BranchLength.lean)" },
+  { repo = "lean4-phylo-astral", what = "the local posterior probability of a branch from the frequencies of its quartet topologies, and the source's Theorem 1, that it is the posterior probability of the branch (PhyloAstral/External/SayyariMirarab2016)" },
 ]
 
 [[paper]]

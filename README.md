@@ -300,7 +300,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Joly, Bruneau (2009), [Measuring Branch Support in Species Trees Obtained by Gene Tree Parsimony](https://doi.org/10.1093/sysbio/syp013)
 - [ ] O'Meara (2010), [New Heuristic Methods for Joint Species Delimitation and Species Tree Inference](https://doi.org/10.1093/sysbio/syp077)
 - [ ] Arenas, Posada (2014), [Simulation of Genome-Wide Evolution under Heterogeneous Substitution Models and Complex Multispecies Coalescent Histories](https://doi.org/10.1093/molbev/msu078)
-- [ ] Sayyari, Mirarab (2016), [Fast Coalescent-Based Computation of Local Branch Support from Quartet Frequencies](https://doi.org/10.1093/molbev/msw079), partly covered by lean4-astral-multi
+- [ ] Sayyari, Mirarab (2016), [Fast Coalescent-Based Computation of Local Branch Support from Quartet Frequencies](https://doi.org/10.1093/molbev/msw079), partly covered by lean4-astral-multi, lean4-phylo-astral
 - [ ] Gaither, Kubatko (2016), [Hypothesis tests for phylogenetic quartets, with applications to coalescent-based species tree inference](https://doi.org/10.1016/j.jtbi.2016.08.013)
 - [ ] Allman, Kubatko, Rhodes (2017), [Split Scores: A Tool to Quantify Phylogenetic Signal in Genome-Scale Data](https://doi.org/10.1093/sysbio/syw103)
 - [ ] Tian, Kubatko (2017), [Rooting phylogenetic trees under the coalescent model using site pattern probabilities](https://doi.org/10.1186/s12862-017-1108-7)
