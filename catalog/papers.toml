@@ -108,7 +108,7 @@ root = "Astral"
 uses = ["lean4-phylo-astral"]
 status = "formalized"
 starred = true
-commit = "318df7cf88593066f667bf8f1f00092baa461201"
+commit = "12c264a12930243c7780894083317f297a0b315e"
 builds_on = ["allman2011", "lafond2019", "degnan2013"]
 covered_by = [
   { repo = "lean4-phylogenetics", what = "the constrained dynamic program of Section 2 and the optimality part of Theorem 1: its output has the largest quartet score among the binary trees with the allowed bipartitions (Phylogenetics/Tree/AstralDP.lean)" },
@@ -126,7 +126,7 @@ url = "https://doi.org/10.1093/bioinformatics/btv234"
 kind = "method"
 root = "AstralII"
 status = "formalized"
-commit = "7862af86188b7bb9f061f5ed0caae790e7c87aed"
+commit = "e31da62003a7aedef0492d2f87db8ccf803a35a8"
 builds_on = ["astral", "allman2011"]
 
 [[paper]]
@@ -180,7 +180,7 @@ kind = "method"
 root = "AstralIII"
 status = "formalized"
 starred = true
-commit = "b59d821ca072f4f6a90497c02d399cd7c0b30f4f"
+commit = "c9e8328471fb9f4f804455b3d989649ef01c07d3"
 builds_on = ["astral", "astral-ii", "allman2011", "kane2017"]
 
 [[paper]]
@@ -235,7 +235,7 @@ kind = "method"
 root = "AstralMulti"
 uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "3ceaa689e8980dddf3406216a83fbad77c0b56cc"
+commit = "c16a5fe9c6e976767e88250c1527edd56619b170"
 builds_on = ["astral", "allman2011", "sayyari2016"]
 
 [[paper]]
@@ -343,7 +343,7 @@ kind = "method"
 root = "Wastral"
 uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "bf764bfe380c513e14a6f19ede50a3a1b4129a08"
+commit = "519a0709168d2007b5ede88358229e9fcdb924cd"
 builds_on = ["allman2011", "astral", "degnan2013"]
 
 [[paper]]
@@ -401,7 +401,7 @@ url = "https://doi.org/10.1093/molbev/msaf172"
 kind = "method"
 root = "Aster"
 status = "formalized"
-commit = "b62b4079dd76b296b1c1897a01707c1191d147c1"
+commit = "9a70b7726398a9e6ec091e26c08f8be2c21f6b26"
 uses = ["lean4-phylo-network", "lean4-phylo-astral"]
 builds_on = ["astral", "allman2011", "solislemus2016", "caster", "wastral", "astral-ii", "astral-iii", "astral-pro", "astral-multi"]
 
@@ -1169,7 +1169,7 @@ kind = "method"
 root = "Caster"
 uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "304580bf8d1e49bf4ca681c05ba86ea820e3cdd1"
+commit = "352e796a2eec576e3c86e225de959140a75438a4"
 builds_on = ["wastral", "astral"]
 covered_by = [
   { repo = "lean4-aster", what = "the F84, JC69 and LM models and their inclusions; on one gene tree, the expected site weights under F84 and JC69 (the weights of ASTER's implementation) and the expected pair weights under the LM models; a counterexample to the F84 weights as printed in Fig. 1D and the supplementary table (Aster/External/Zhang2025/)" },
@@ -2611,7 +2611,7 @@ root = "AstralPro"
 uses = ["lean4-phylo-astral"]
 status = "formalized"
 starred = true
-commit = "e02196f37bfd1bc3d27b313bcad09d48e8a3d581"
+commit = "93d1aa331306ae61d93f0cb92679048f7be3e5ee"
 builds_on = ["astral", "astral-iii", "lafond2019", "kane2017"]
 
 [[paper]]
@@ -2751,7 +2751,7 @@ kind = "method"
 root = "AstralPro2"
 uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "fe37fa876c5524ea88faedc1bdbe4773f375518c"
+commit = "371af316b2af2f534a630fddde29500373517618"
 builds_on = ["astral-pro"]
 
 [[paper]]
