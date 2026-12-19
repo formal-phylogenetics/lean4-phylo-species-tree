@@ -105,9 +105,10 @@ title = "ASTRAL: Genome-Scale Coalescent-Based Species Tree Estimation"
 url = "https://doi.org/10.1093/bioinformatics/btu462"
 kind = "method"
 root = "Astral"
+uses = ["lean4-phylo-astral"]
 status = "formalized"
 starred = true
-commit = "d68d0b0231e9543312c152d9680689a1b6442fc6"
+commit = "318df7cf88593066f667bf8f1f00092baa461201"
 builds_on = ["allman2011", "lafond2019", "degnan2013"]
 covered_by = [
   { repo = "lean4-phylogenetics", what = "the constrained dynamic program of Section 2 and the optimality part of Theorem 1: its output has the largest quartet score among the binary trees with the allowed bipartitions (Phylogenetics/Tree/AstralDP.lean)" },
@@ -125,7 +126,7 @@ url = "https://doi.org/10.1093/bioinformatics/btv234"
 kind = "method"
 root = "AstralII"
 status = "formalized"
-commit = "614a4704ab4166b1e9354a87864225c6f8700995"
+commit = "7862af86188b7bb9f061f5ed0caae790e7c87aed"
 builds_on = ["astral", "allman2011"]
 
 [[paper]]
@@ -164,7 +165,7 @@ url = "https://doi.org/10.37236/6797"
 kind = "theory"
 root = "Kane2017"
 status = "formalized"
-commit = "e7df745361cbf48852f05784b9bc1f6e2d3dc176"
+commit = "057a30e64855518c77f7f508cade7ebdd8273089"
 
 [[paper]]
 id = "astral-iii"
@@ -179,7 +180,7 @@ kind = "method"
 root = "AstralIII"
 status = "formalized"
 starred = true
-commit = "ff1b48679db83679cfa9cd3a42717c4ae5e28fe8"
+commit = "a01d5dc5432a90136c9fb70feb3ea62be1a51447"
 builds_on = ["astral", "astral-ii", "allman2011", "kane2017"]
 
 [[paper]]
@@ -232,8 +233,9 @@ title = "Multi-Allele Species Reconstruction Using ASTRAL"
 url = "https://doi.org/10.1016/j.ympev.2018.10.033"
 kind = "method"
 root = "AstralMulti"
+uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "5592e7e96bf4fcb76fd8d0dde15706dc98b76600"
+commit = "3ceaa689e8980dddf3406216a83fbad77c0b56cc"
 builds_on = ["astral", "allman2011", "sayyari2016"]
 
 [[paper]]
@@ -341,7 +343,7 @@ kind = "method"
 root = "Wastral"
 uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "7957ad726a065859244d70a59be3adb9ad24601c"
+commit = "bf764bfe380c513e14a6f19ede50a3a1b4129a08"
 builds_on = ["allman2011", "astral", "degnan2013"]
 
 [[paper]]
@@ -357,7 +359,7 @@ kind = "method"
 root = "TreeQmc"
 uses = ["lean4-phylo-qmc"]
 status = "formalized"
-commit = "0d6bb3712529a1ef213cd1042fef2a9dbb067e71"
+commit = "80d31f2e34d95e0b5a494d04b456ccc571d62a93"
 starred = true
 builds_on = ["qmc", "wqmc"]
 
@@ -399,7 +401,7 @@ url = "https://doi.org/10.1093/molbev/msaf172"
 kind = "method"
 root = "Aster"
 status = "formalized"
-commit = "c1d131abec713277395bffcc867bb2a2e30e6fbd"
+commit = "9db7991bc82fe6c0f6856266e9a3fecfc5953858"
 uses = ["lean4-phylo-network", "lean4-phylo-astral"]
 builds_on = ["astral", "allman2011", "solislemus2016", "caster", "wastral", "astral-ii", "astral-iii", "astral-pro", "astral-multi"]
 
@@ -1167,7 +1169,7 @@ kind = "method"
 root = "Caster"
 uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "499dccd97bc86dab3606736d5550973613bd9310"
+commit = "304580bf8d1e49bf4ca681c05ba86ea820e3cdd1"
 builds_on = ["wastral", "astral"]
 covered_by = [
   { repo = "lean4-aster", what = "the F84, JC69 and LM models and their inclusions; on one gene tree, the expected site weights under F84 and JC69 (the weights of ASTER's implementation) and the expected pair weights under the LM models; a counterexample to the F84 weights as printed in Fig. 1D and the supplementary table (Aster/External/Zhang2025/)" },
@@ -2606,9 +2608,10 @@ title = "ASTRAL-Pro: Quartet-Based Species-Tree Inference Despite Paralogy"
 url = "https://doi.org/10.1093/molbev/msaa139"
 kind = "method"
 root = "AstralPro"
+uses = ["lean4-phylo-astral"]
 status = "formalized"
 starred = true
-commit = "8aa702be3ed46a7d1c379dc9f5a47c0a10c77318"
+commit = "12cbf2f1ac41e90ddb3d22775022aca09451e869"
 builds_on = ["astral", "astral-iii", "lafond2019"]
 
 [[paper]]
@@ -2748,7 +2751,7 @@ kind = "method"
 root = "AstralPro2"
 uses = ["lean4-phylo-astral"]
 status = "formalized"
-commit = "f9fd5c86d799fa71bddb4fab1dd96d2280e31ad1"
+commit = "3e89944bf9f6ccd4cc4b6651f2514dc3473bed0a"
 builds_on = ["astral-pro", "wastral"]
 
 [[paper]]
